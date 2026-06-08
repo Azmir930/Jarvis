@@ -1,0 +1,36 @@
+Project Approach and Algorithm
+
+1. Intent recognition algorithm
+- Hybrid intent detection combining rule-based keyword matching with model-based classification.
+- The code first checks for explicit keywords and patterns using `rule_based_intent(text)`.
+- If no rule-based intent is found, it uses a serialized machine learning model (`model.pkl` or `intent_model.joblib`) and an optional vectorizer (`vectorizer.pkl`).
+- Model prediction uses probability scores when available and only returns an intent when confidence is above a threshold.
+
+2. Rule-based approach
+- Uses simple keyword lists to detect high-confidence commands such as jokes, advice, music playback, weather, news, calculations, email, and website opening.
+- Allows direct handling of common commands without needing the ML model.
+
+3. ML-based approach
+- Uses an intent classification model from scikit-learn or a compatible pipeline.
+- The model is trained using TF-IDF feature extraction and a one-vs-rest Logistic Regression classifier.
+- When a pipeline model is used, the text is passed directly into the model for prediction.
+- When a standalone model is used, the text is transformed with `vectorizer.transform([text])` before prediction.
+- Prediction can use `predict_proba` for confidence scoring or fallback to `predict`.
+
+4. Query extraction and parsing
+- The project includes helper functions to extract search terms, music queries, open commands, email addresses, and numeric values.
+- These functions normalize spoken or typed input and strip conversational prefixes.
+
+5. Action handling
+- The `handle_intent(intent, text, confidence)` function routes recognized intents to specific handlers.
+- Supported actions include playing music, opening websites, weather lookup, news, calculator, sending email, chat conversation, jokes, advice, volume control, and brightness control.
+- Some actions use optional helper modules and fall back gracefully if a module is unavailable.
+
+6. Fallback behavior
+- When no intent is identified or confidence is low, the assistant attempts a Wikipedia search using `search_wikipedia(query)`.
+- If the query is still not handled, it falls back to conversational responses from `generate_chat_response(text, history)`.
+
+7. Overall approach
+- The project is designed as a modular assistant with safe optional imports.
+- It prioritizes rule-based commands for reliability, then uses ML for broader intent recognition.
+- The assistant supports both text and voice input, with voice input optional when SpeechRecognition is installed.

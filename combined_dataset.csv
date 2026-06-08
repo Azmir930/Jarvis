@@ -1,0 +1,2137 @@
+text,intent
+please tell me headlines for me,news
+can you go to youtube now,open_youtube
+could you shutdown pc please,shutdown_pc
+hey jarvis open youtube website now,open_youtube
+please what can you do now,capabilities
+can you what can your features,capabilities
+what can you do quickly,capabilities
+can you what can your functions please,capabilities
+who are you,assistant_name
+what are your skills,capabilities
+hey what can you do please,capabilities
+could you go to facebook app please,open_facebook
+what can you do,capabilities
+could you open notes app for me,open_notepad
+jarvis launch youtube app for me,open_youtube
+could you show me your functions,capabilities
+can you run browser,open_chrome
+hey jarvis what is weather today please,weather
+jarvis power off system for me,shutdown_pc
+show weather today quickly,weather
+jarvis tell me headlines please,news
+jarvis tell me your features please,capabilities
+jarvis what can you do please,capabilities
+can you turn on songs please,play_music
+search on google chrome please,open_google
+what are your abilities,capabilities
+can you play playlist for me,play_music
+good evening,greeting
+please launch chrome quickly,open_chrome
+jarvis run google chrome for me,open_chrome
+please stop jarvis,exit
+please run calc,open_calculator
+tell me your functions now,capabilities
+what can your features please,capabilities
+can you good evening quickly,greeting
+could you show me your functions,capabilities
+jarvis tell me your features please,capabilities
+run calc for me,open_calculator
+please play audio quickly,play_music
+can you goodbye system,exit
+could you tell me your functions now,capabilities
+please what can you do now,capabilities
+jarvis tell me you do now,capabilities
+jarvis reboot computer,restart_pc
+start instagram app now,open_instagram
+turn on music quickly,play_music
+can you what can you do please,capabilities
+please start playlist for me,play_music
+jarvis tell me you do now,capabilities
+jarvis what can your functions please,capabilities
+hey jarvis launch google chrome quickly,open_google
+assistant what can you do,capabilities
+can you what can you do now,capabilities
+hey jarvis give me headlines for me,news
+hey jarvis look for on youtube python tutorials for me,youtube_search
+jarvis tell me latest news now,news
+can you what can your features,capabilities
+can you what can your features please,capabilities
+what can you do for me,capabilities
+please stop assistant,exit
+please launch youtube website for me,open_youtube
+resume audio please,play_music
+please go to google chrome now,open_chrome
+run browser quickly,open_chrome
+reboot pc quickly,restart_pc
+show me your functions,capabilities
+jarvis open google chrome please,open_chrome
+can you open google chrome please,open_chrome
+hey jarvis search youtube for python tutorials quickly,youtube_search
+jarvis tell me you do now,capabilities
+please resume audio now,play_music
+tell me what you can do,capabilities
+could you show me your features please,capabilities
+jarvis what can you do quickly,capabilities
+what can your features please,capabilities
+could you run youtube app,open_youtube
+can you turn on playlist quickly,play_music
+hey jarvis show me today news quickly,news
+could you what can your functions for me,capabilities
+jarvis start facebook for me,open_facebook
+please tell me you do please,capabilities
+assistant what can you do quickly,capabilities
+tell me weather forecast please,weather
+please what is current time quickly,time
+could you show me you do for me,capabilities
+jarvis what can you do now,capabilities
+hey jarvis show me your functions now,capabilities
+can you show me you do quickly,capabilities
+can you tell me your functions now,capabilities
+hey what can you do quickly,capabilities
+hey what can you do quickly,capabilities
+hey jarvis show me you do please,capabilities
+could you tell me your features now,capabilities
+jarvis what can you do please,capabilities
+can you what is weather forecast for me,weather
+could you turn off computer please,shutdown_pc
+can you launch youtube please,open_youtube
+can you what can you do now,capabilities
+jarvis tell me your functions for me,capabilities
+what can you do for me,capabilities
+hey jarvis what can your functions,capabilities
+hey jarvis show me your functions now,capabilities
+jarvis show weather today,weather
+give me today news quickly,news
+could you who made this assistant,creator
+what can you do,capabilities
+what are you able to do,capabilities
+jarvis launch google please,open_google
+hey jarvis restart computer,restart_pc
+please show me you do now,capabilities
+what features do you have,capabilities
+please start facebook please,open_facebook
+jarvis tell me you do now,capabilities
+could you launch browser now,open_chrome
+what is today weather now,weather
+what are your abilities,capabilities
+jarvis tell me your functions quickly,capabilities
+assistant what can you do quickly,capabilities
+please open browser quickly,open_chrome
+can you please provide today's top headlines from the news,news
+could you search youtube for a tutorial on machine learning,youtube_search
+please open google chrome and search for the latest developer documentation,open_google
+what advanced tasks are you capable of performing,capabilities
+please tell me more about your features and abilities,capabilities
+can you switch off the computer safely for me,shutdown_pc
+restart the system now,restart_pc
+open the calculator application and compute 42 times 7,open_calculator
+"I would like to stop now, goodbye",exit
+tell me your name and what you can do for me,assistant_name
+please open YouTube and play ambient study music,play_music
+could you open the notepad and start a new note,open_notepad
+please tell me the current weather forecast and temperature,weather
+open the codeforces website for me,open_website
+play my playlist and resume where I left off,play_music
+show me the latest news headlines and summaries,news
+what system controls do you support,capabilities
+can you show weather forecast now,weather
+can you go to insta now,open_instagram
+jarvis tell me your functions for me,capabilities
+could you show me you do for me,capabilities
+go to instagram quickly,open_instagram
+jarvis open notes app please,open_notepad
+jarvis run chrome now,open_chrome
+jarvis tell me your features please,capabilities
+hey jarvis open youtube quickly,open_youtube
+could you tell me your features now,capabilities
+tell me your capabilities,capabilities
+please restart computer please,restart_pc
+jarvis launch youtube,open_youtube
+jarvis open browser quickly,open_chrome
+start music for me,play_music
+can you what can you do,capabilities
+could you start instagram app for me,open_instagram
+hey jarvis show me you do for me,capabilities
+what can you do,capabilities
+hey jarvis start facebook now,open_facebook
+could you open google,open_google
+what can you do please,capabilities
+please launch facebook now,open_facebook
+jarvis what can your functions please,capabilities
+what you do,capabilities
+play music now,play_music
+can you goodbye assistant quickly,exit
+hey jarvis goodbye system for me,exit
+what can you do for me,capabilities
+jarvis tell me you do now,capabilities
+please show me today news quickly,news
+please run notepad please,open_notepad
+what is your name,assistant_name
+please hey for me,greeting
+jarvis tell me your features,capabilities
+could you show me you do for me,capabilities
+hey jarvis launch google chrome now,open_google
+what are your abilities,capabilities
+could you what can your functions for me,capabilities
+can you what can you do please,capabilities
+hey jarvis tell me your features,capabilities
+can you who developed you quickly,creator
+jarvis what can you do quickly,capabilities
+can you show me time now,time
+please open google chrome please,open_chrome
+what are your skills,capabilities
+hey now,greeting
+could you launch facebook for me,open_facebook
+please show me you do now,capabilities
+can you what can you do quickly,capabilities
+please stop jarvis for me,exit
+can you appreciate it for me,thanks
+can you open youtube app quickly,open_youtube
+could you show me your functions quickly,capabilities
+jarvis tell me you do for me,capabilities
+stop system quickly,exit
+hey jarvis shutdown pc,shutdown_pc
+could you tell me you do quickly,capabilities
+could you open calc please,open_calculator
+please show me your features now,capabilities
+please launch google chrome for me,open_google
+what can your features please,capabilities
+could you tell me you do quickly,capabilities
+hey jarvis show me you do for me,capabilities
+what can you do quickly,capabilities
+open google chrome now,open_chrome
+could you what is weather today,weather
+show me your functions now,capabilities
+what you can do,capabilities
+jarvis launch notepad please,open_notepad
+jarvis give me current time for me,time
+please open youtube website,open_youtube
+could you launch calculator quickly,open_calculator
+what is current time quickly,time
+can you close assistant quickly,exit
+close jarvis for me,exit
+hey what can you do quickly,capabilities
+please show me your features now,capabilities
+tell me weather today please,weather
+jarvis turn on audio now,play_music
+hey jarvis show me you do please,capabilities
+could you tell me you do quickly,capabilities
+can you launch google chrome now,open_chrome
+could you what can your features,capabilities
+jarvis tell me your functions for me,capabilities
+play playlist quickly,play_music
+jarvis tell me latest news for me,news
+could you say your name quickly,assistant_name
+tell me you do,capabilities
+jarvis launch chrome please,open_chrome
+good evening quickly,greeting
+what can your features please,capabilities
+what can you help me with,capabilities
+hey what can you do quickly,capabilities
+thanks please,thanks
+can you what can your functions please,capabilities
+please find on youtube music videos please,youtube_search
+jarvis tell me you do for me,capabilities
+tell me your functions now,capabilities
+can you goodbye jarvis for me,exit
+can you tell me your functions now,capabilities
+tell me your functions now,capabilities
+can you start instagram now,open_instagram
+jarvis show me you do now,capabilities
+jarvis what can your features,capabilities
+run notepad now,open_notepad
+could you show me you do quickly,capabilities
+jarvis start youtube app,open_youtube
+can you start instagram,open_instagram
+hey jarvis tell me your features,capabilities
+please show me headlines,news
+could you start playlist now,play_music
+what can your functions please,capabilities
+please open the codeforces website for me,open_website
+please hello for me,greeting
+could you tell me your features now,capabilities
+could you show me you do for me,capabilities
+please launch insta,open_instagram
+hey jarvis tell me the time for me,time
+show me your functions,capabilities
+can you start facebook now,open_facebook
+could you open instagram app,open_instagram
+please open calculator please,open_calculator
+what can your functions please,capabilities
+can you what can you do,capabilities
+jarvis what can you do,capabilities
+can you start calc quickly,open_calculator
+please what can you do quickly,capabilities
+search on google quickly,open_google
+jarvis power off system,shutdown_pc
+could you show me your features please,capabilities
+hey jarvis launch browser please,open_google
+open chrome for me,open_chrome
+tell me your capabilities,capabilities
+please show me you do now,capabilities
+exit system please,exit
+could you show me you do quickly,capabilities
+please stop jarvis please,exit
+jarvis start songs quickly,play_music
+what can you do for me,capabilities
+could you tell me you do quickly,capabilities
+hey jarvis launch google chrome now,open_chrome
+jarvis search youtube for music videos please,youtube_search
+tell me about your day,chatbot
+i want to chat with you,chatbot
+what do you think about artificial intelligence,chatbot
+i am feeling a bit bored,chatbot
+can we talk about something interesting,chatbot
+what is your opinion on music,chatbot
+tell me something interesting,chatbot
+do you like talking to me,chatbot
+how do you spend your time,chatbot
+let's have a conversation,chatbot
+can you what can you do quickly,capabilities
+please tell me latest news quickly,news
+hey jarvis good evening please,greeting
+can you show me you do quickly,capabilities
+can you search on google chrome quickly,open_google
+jarvis tell me weather today please,weather
+could you tell me you do quickly,capabilities
+can you launch calc quickly,open_calculator
+hey jarvis open instagram app,open_instagram
+could you show me you do for me,capabilities
+start music,play_music
+show me your functions now,capabilities
+launch notepad,open_notepad
+jarvis what can you do quickly,capabilities
+show me your functions now,capabilities
+tell me current time please,time
+please open youtube website quickly,open_youtube
+what can you do for me,capabilities
+run browser,open_chrome
+could you power off computer please,shutdown_pc
+hey jarvis open browser now,open_google
+can you tell me what should i call you,assistant_name
+what can your functions please,capabilities
+hey jarvis search on browser for me,open_google
+could you look for on youtube music videos please,youtube_search
+jarvis tell me your functions quickly,capabilities
+jarvis restart system now,restart_pc
+tell me your functions now,capabilities
+please shutdown computer quickly,shutdown_pc
+can you show me you do quickly,capabilities
+please what can you do now,capabilities
+jarvis open google chrome now,open_chrome
+who made you please,creator
+hey jarvis start facebook app for me,open_facebook
+jarvis what can you do please,capabilities
+hey jarvis launch browser quickly,open_chrome
+can you search on google quickly,open_google
+can you what can you do,capabilities
+could you what can your features,capabilities
+please show me your features now,capabilities
+can you tell me your functions now,capabilities
+what can you do quickly,capabilities
+hey jarvis start notepad for me,open_notepad
+hey jarvis launch youtube app quickly,open_youtube
+can you shutdown system,shutdown_pc
+can you tell me your functions,capabilities
+can you start music now,play_music
+jarvis reboot system for me,restart_pc
+goodbye assistant quickly,exit
+can you show me your functions for me,capabilities
+can you launch insta quickly,open_instagram
+can you what can your features,capabilities
+turn off system quickly,shutdown_pc
+what can you do please,capabilities
+what can you do now,capabilities
+jarvis run chrome quickly,open_chrome
+could you close assistant now,exit
+jarvis open youtube now,open_youtube
+could you what is the time,time
+can you go to youtube app please,open_youtube
+could you open youtube,open_youtube
+tell me today weather for me,weather
+could you tell me your features now,capabilities
+hey jarvis exit system please,exit
+please start calc,open_calculator
+jarvis go to facebook now,open_facebook
+could you show me your functions quickly,capabilities
+could you show me you do for me,capabilities
+could you tell me latest news quickly,news
+what can you do for me,capabilities
+start Chrome,open_chrome
+hey jarvis go to insta quickly,open_instagram
+show me latest news for me,news
+can you thank you quickly,thanks
+what you do,capabilities
+hey jarvis open instagram app now,open_instagram
+what can your functions for me,capabilities
+please turn on songs,play_music
+can you what can you do,capabilities
+stop jarvis now,exit
+jarvis exit jarvis,exit
+can you go to youtube please,open_youtube
+jarvis open instagram now,open_instagram
+hey jarvis turn on songs for me,play_music
+could you tell me your functions now,capabilities
+jarvis show me you do for me,capabilities
+can you what can your features please,capabilities
+could you start google chrome please,open_google
+could you open instagram app for me,open_instagram
+can you start notes app,open_notepad
+hey jarvis show me you do for me,capabilities
+show me your functions,capabilities
+can you resume playlist for me,play_music
+could you show me you do for me,capabilities
+please exit jarvis now,exit
+please launch google quickly,open_google
+please what can you do quickly,capabilities
+show me your functions now,capabilities
+what can you do,capabilities
+can you what can you do now,capabilities
+could you play music,play_music
+what can your functions for me,capabilities
+please launch facebook for me,open_facebook
+can you what can you do quickly,capabilities
+jarvis what can you do quickly,capabilities
+can you what can your features,capabilities
+what can you do for me,capabilities
+jarvis what can your functions please,capabilities
+could you show me your features please,capabilities
+could you show me your functions,capabilities
+jarvis what can your features,capabilities
+can you show me you do quickly,capabilities
+hello,greeting
+hey jarvis bye system,exit
+what can you do quickly,capabilities
+jarvis go to youtube app quickly,open_youtube
+hey jarvis tell me your features for me,capabilities
+could you tell me weather forecast for me,weather
+please tell me current time quickly,time
+please launch notes app please,open_notepad
+tell me your capabilities,capabilities
+could you show me your functions,capabilities
+could you tell me your functions now,capabilities
+please what can you do now,capabilities
+go to facebook app now,open_facebook
+what is weather today please,weather
+could you start youtube app for me,open_youtube
+please show me you do now,capabilities
+assistant what can you do,capabilities
+please close system please,exit
+please start youtube website,open_youtube
+jarvis show me you do for me,capabilities
+could you launch instagram app please,open_instagram
+start facebook app now,open_facebook
+can you what can your functions please,capabilities
+jarvis play songs for me,play_music
+show me your functions,capabilities
+hey jarvis go to instagram quickly,open_instagram
+can you tell me weather today quickly,weather
+could you show me you do quickly,capabilities
+hey jarvis bye system now,exit
+what is today weather,weather
+run youtube website now,open_youtube
+could you tell me latest news for me,news
+jarvis start facebook please,open_facebook
+assistant what can you do,capabilities
+can you open chrome please,open_chrome
+search on google please,open_google
+could you start browser,open_chrome
+assistant what can you do quickly,capabilities
+what you can do,capabilities
+please show me you do now,capabilities
+could you power off computer now,shutdown_pc
+can you give me today news please,news
+jarvis start google quickly,open_google
+please show me you do now,capabilities
+could you turn on music now,play_music
+please launch browser,open_chrome
+what can you do quickly,capabilities
+can you what is weather today,weather
+jarvis tell me today news please,news
+can you find on youtube music videos now,youtube_search
+what features do you have,capabilities
+tell me your functions now,capabilities
+tell me what you can do,capabilities
+jarvis what can your features,capabilities
+jarvis start instagram app,open_instagram
+start notepad quickly,open_notepad
+please start notepad for me,open_notepad
+tell me your capabilities,capabilities
+could you start music now,play_music
+jarvis find on youtube music videos now,youtube_search
+could you tell me your functions now,capabilities
+what can your features please,capabilities
+hey jarvis what can your functions,capabilities
+what can you do,capabilities
+what features do you have,capabilities
+jarvis show me headlines quickly,news
+could you reboot pc please,restart_pc
+could you launch notes app for me,open_notepad
+could you search on google chrome,open_google
+tell me what you can do,capabilities
+can you what can your features,capabilities
+hey jarvis what can you do quickly,capabilities
+hey jarvis tell me you do please,capabilities
+hey jarvis open chrome now,open_chrome
+could you open facebook app for me,open_facebook
+could you many thanks please,thanks
+hey jarvis look for on youtube music videos now,youtube_search
+what can you help me with,capabilities
+jarvis what can you do,capabilities
+could you tell me headlines please,news
+could you launch youtube website for me,open_youtube
+jarvis start calc please,open_calculator
+can you look for on youtube music videos please,youtube_search
+hey what can you do please,capabilities
+please what can you do now,capabilities
+hey jarvis tell me your features,capabilities
+could you tell me your features now,capabilities
+can you resume music for me,play_music
+could you show me your functions quickly,capabilities
+could you what can your functions for me,capabilities
+could you start instagram app please,open_instagram
+jarvis tell me your features please,capabilities
+launch calculator,open_calculator
+hey jarvis find on youtube python tutorials please,youtube_search
+hey jarvis start browser now,open_chrome
+please start notepad,open_notepad
+jarvis what can you do please,capabilities
+hey jarvis tell me your features for me,capabilities
+could you what is your name for me,assistant_name
+who made this assistant quickly,creator
+can you launch youtube for me,open_youtube
+can you tell me your functions now,capabilities
+jarvis tell me you do for me,capabilities
+resume music please,play_music
+can you say what should i call you for me,assistant_name
+jarvis what is current time,time
+start google chrome for me,open_chrome
+hey jarvis restart system now,restart_pc
+please start notes app now,open_notepad
+can you what can you do,capabilities
+show me your functions,capabilities
+jarvis open chrome please,open_chrome
+please what can you do quickly,capabilities
+please search youtube for music videos,youtube_search
+please goodbye jarvis,exit
+what you can do,capabilities
+hey jarvis open chrome for me,open_chrome
+hey jarvis show me you do for me,capabilities
+tell me you do,capabilities
+hey what can you do,capabilities
+could you what can your functions for me,capabilities
+jarvis tell me your functions for me,capabilities
+could you launch notes app quickly,open_notepad
+please play music for me,play_music
+open google for me,open_google
+hey jarvis start music please,play_music
+can you open notes app quickly,open_notepad
+what you do,capabilities
+hey jarvis tell me you do please,capabilities
+hey what can you do,capabilities
+jarvis look for on youtube music videos please,youtube_search
+hey jarvis who made you now,creator
+can you what can your features please,capabilities
+can you what can your functions please,capabilities
+what you can do,capabilities
+could you good evening please,greeting
+what can you help me with,capabilities
+hey jarvis start youtube now,open_youtube
+hey what can you do,capabilities
+what can you do now,capabilities
+please start audio please,play_music
+jarvis go to youtube please,open_youtube
+jarvis show me you do for me,capabilities
+please give me time now for me,time
+can you what can your features please,capabilities
+can you what can you do quickly,capabilities
+could you run notes app now,open_notepad
+could you thanks for me,thanks
+hey jarvis go to youtube app now,open_youtube
+could you go to youtube website quickly,open_youtube
+can you bye jarvis now,exit
+please hello,greeting
+hey jarvis who developed this assistant please,creator
+assistant what can you do,capabilities
+hey jarvis tell me your features for me,capabilities
+hey jarvis thank you,thanks
+jarvis what can you do now,capabilities
+hey jarvis show me you do please,capabilities
+please goodbye jarvis now,exit
+can you start youtube website quickly,open_youtube
+can you start instagram app quickly,open_instagram
+please start songs,play_music
+please good evening for me,greeting
+can you restart computer,restart_pc
+please start instagram now,open_instagram
+jarvis stop jarvis,exit
+could you launch youtube website now,open_youtube
+jarvis appreciate it for me,thanks
+jarvis start google chrome now,open_chrome
+jarvis show me you do for me,capabilities
+hey what can you do quickly,capabilities
+can you who developed this assistant now,creator
+could you shutdown pc quickly,shutdown_pc
+can you tell me your functions now,capabilities
+can you run calculator for me,open_calculator
+many thanks quickly,thanks
+can you what can you do,capabilities
+can you who made you,creator
+could you good evening quickly,greeting
+please power off computer for me,shutdown_pc
+what you do,capabilities
+hey jarvis open notes app,open_notepad
+hey jarvis turn off pc please,shutdown_pc
+hey jarvis play music please,play_music
+hey jarvis search on browser,open_google
+could you tell me your functions now,capabilities
+open calculator,open_calculator
+could you open calculator quickly,open_calculator
+jarvis go to youtube app,open_youtube
+please start audio for me,play_music
+what are you able to do,capabilities
+jarvis turn on music now,play_music
+show me your functions,capabilities
+jarvis start browser please,open_chrome
+could you open youtube app for me,open_youtube
+start google chrome quickly,open_chrome
+jarvis what can you do,capabilities
+jarvis what can you do now,capabilities
+can you what can your features,capabilities
+could you start audio,play_music
+can you start calc,open_calculator
+hey jarvis what can your functions,capabilities
+assistant what can you do,capabilities
+what are you able to do,capabilities
+hey jarvis run youtube app,open_youtube
+can you reboot computer please,restart_pc
+what features do you have,capabilities
+could you start browser now,open_chrome
+can you start chrome now,open_chrome
+hey what can you do quickly,capabilities
+can you what can your features please,capabilities
+hey jarvis tell me you do please,capabilities
+tell me your functions now,capabilities
+launch youtube,open_youtube
+jarvis what can your functions please,capabilities
+please turn on audio quickly,play_music
+show me headlines for me,news
+show me your functions,capabilities
+jarvis start audio please,play_music
+jarvis go to facebook app please,open_facebook
+can you start audio,play_music
+what you can do,capabilities
+jarvis what can you do please,capabilities
+could you go to instagram quickly,open_instagram
+please turn on songs please,play_music
+what can you do please,capabilities
+hey jarvis tell me what should i call you for me,assistant_name
+please show me your features now,capabilities
+hey jarvis search on google please,open_google
+can you tell me your name,assistant_name
+run browser now,open_chrome
+hey jarvis launch youtube website for me,open_youtube
+could you show me you do for me,capabilities
+please open youtube now,open_youtube
+assistant what can you do,capabilities
+what are your abilities,capabilities
+jarvis give me the time for me,time
+jarvis tell me your functions for me,capabilities
+can you tell me today news quickly,news
+jarvis start chrome quickly,open_chrome
+hey what can you do please,capabilities
+please start youtube,open_youtube
+jarvis tell me your functions for me,capabilities
+hey jarvis start songs,play_music
+hey jarvis open google chrome,open_chrome
+hey jarvis open insta quickly,open_instagram
+jarvis launch google quickly,open_google
+could you launch youtube please,open_youtube
+can you start calculator now,open_calculator
+say your name,assistant_name
+hey jarvis start calc,open_calculator
+can you show me your functions for me,capabilities
+could you launch youtube app,open_youtube
+could you give me current time quickly,time
+can you what can you do quickly,capabilities
+can you launch browser please,open_chrome
+find on youtube python tutorials for me,youtube_search
+hey jarvis run youtube please,open_youtube
+open Chrome now,open_chrome
+jarvis start browser for me,open_google
+jarvis go to browser now,open_google
+thanks now,thanks
+please what can you do,capabilities
+who developed this assistant now,creator
+can you show me today news,news
+hey what can you do quickly,capabilities
+jarvis show me you do for me,capabilities
+can you tell me weather today now,weather
+jarvis tell me your features please,capabilities
+could you tell me your features now,capabilities
+could you show me your functions quickly,capabilities
+please what is current time for me,time
+jarvis show me you do for me,capabilities
+what can you do please,capabilities
+thanks quickly,thanks
+please show me your features now,capabilities
+show me today news,news
+can you what is time now now,time
+jarvis tell me headlines for me,news
+hey jarvis tell me you do please,capabilities
+could you show me you do for me,capabilities
+can you what can your features please,capabilities
+what can your features please,capabilities
+jarvis tell me your functions quickly,capabilities
+hey jarvis tell me your features,capabilities
+what can you do for me,capabilities
+please show me you do now,capabilities
+jarvis show me you do now,capabilities
+start browser please,open_chrome
+jarvis look for on youtube python tutorials please,youtube_search
+hey what can you do quickly,capabilities
+can you who created this assistant now,creator
+jarvis tell me today weather quickly,weather
+can you tell me your functions,capabilities
+could you launch google chrome please,open_chrome
+please launch google chrome,open_chrome
+hey jarvis show me you do for me,capabilities
+could you power off pc for me,shutdown_pc
+hey jarvis show me your functions now,capabilities
+tell me what you can do,capabilities
+hey jarvis show me you do please,capabilities
+jarvis go to youtube,open_youtube
+jarvis what can you do,capabilities
+please close assistant for me,exit
+could you search youtube for machine learning,youtube_search
+hey jarvis tell me latest news for me,news
+show me the time quickly,time
+jarvis turn on playlist now,play_music
+jarvis show me you do now,capabilities
+can you what can you do quickly,capabilities
+can you what can your features,capabilities
+jarvis search on browser,open_google
+play audio quickly,play_music
+can you tell me your functions,capabilities
+hey jarvis go to youtube website for me,open_youtube
+jarvis what can you do please,capabilities
+jarvis show me you do now,capabilities
+can you tell me your functions now,capabilities
+can you what can you do,capabilities
+play songs for me,play_music
+could you exit assistant now,exit
+what can your functions for me,capabilities
+show me your functions,capabilities
+hey jarvis power off computer,shutdown_pc
+hey jarvis tell me time now now,time
+what you do,capabilities
+hey jarvis start facebook app now,open_facebook
+what can your functions please,capabilities
+please reboot computer for me,restart_pc
+jarvis turn on audio,play_music
+go to google for me,open_google
+please tell me you do please,capabilities
+could you start audio for me,play_music
+go to insta now,open_instagram
+can you launch instagram app,open_instagram
+hey jarvis tell me your features for me,capabilities
+search on browser now,open_google
+what you can do,capabilities
+jarvis run youtube,open_youtube
+jarvis open chrome quickly,open_chrome
+hi,greeting
+stop system please,exit
+can you bye system now,exit
+please who created you please,creator
+jarvis what can you do quickly,capabilities
+can you show me you do quickly,capabilities
+can you start calculator quickly,open_calculator
+can you run google chrome for me,open_chrome
+assistant what can you do quickly,capabilities
+hey jarvis what can you do quickly,capabilities
+jarvis launch browser quickly,open_google
+what can you do now,capabilities
+can you show me you do quickly,capabilities
+please show weather forecast for me,weather
+launch chrome quickly,open_chrome
+could you what can your features,capabilities
+can you what can you do please,capabilities
+jarvis start music for me,play_music
+jarvis tell me your features please,capabilities
+hey jarvis what is weather today for me,weather
+hey jarvis good evening now,greeting
+what can you do now,capabilities
+jarvis bye assistant please,exit
+hey jarvis what can your functions,capabilities
+can you what can you do quickly,capabilities
+jarvis what can you do quickly,capabilities
+jarvis tell me you do for me,capabilities
+can you go to facebook app for me,open_facebook
+could you start calc quickly,open_calculator
+could you show me current time quickly,time
+can you what can your functions please,capabilities
+please open google chrome,open_google
+hey jarvis resume songs quickly,play_music
+please close jarvis please,exit
+tell me weather forecast now,weather
+can you who developed you,creator
+hey what can you do please,capabilities
+could you go to youtube website for me,open_youtube
+jarvis open chrome,open_chrome
+jarvis show me you do now,capabilities
+can you start youtube website please,open_youtube
+please show me your features now,capabilities
+please what can you do,capabilities
+could you open browser quickly,open_chrome
+launch notepad quickly,open_notepad
+launch Chrome browser,open_chrome
+say what should i call you now,assistant_name
+please close assistant now,exit
+can you what can your functions please,capabilities
+can you open instagram app quickly,open_instagram
+jarvis tell me you do for me,capabilities
+please what is time now please,time
+can you go to insta for me,open_instagram
+jarvis tell me your features,capabilities
+can you show me your functions for me,capabilities
+can you open youtube website please,open_youtube
+tell me you do,capabilities
+jarvis tell me your features please,capabilities
+could you show me you do quickly,capabilities
+please bye system for me,exit
+can you give me current time quickly,time
+please tell me today news please,news
+could you launch calc for me,open_calculator
+could you open youtube website quickly,open_youtube
+please go to browser quickly,open_chrome
+please show me your features now,capabilities
+please start facebook app please,open_facebook
+could you start calc for me,open_calculator
+tell me what should i call you please,assistant_name
+hey jarvis tell me you do please,capabilities
+could you show me your features please,capabilities
+what features do you have,capabilities
+can you resume audio,play_music
+could you show me you do for me,capabilities
+jarvis tell me your functions for me,capabilities
+show me your functions,capabilities
+hey jarvis show me you do for me,capabilities
+can you close jarvis,exit
+can you show me you do quickly,capabilities
+jarvis what can you do please,capabilities
+could you go to browser quickly,open_chrome
+can you launch youtube app for me,open_youtube
+please launch instagram please,open_instagram
+go to youtube website for me,open_youtube
+jarvis tell me your functions for me,capabilities
+could you tell me your features now,capabilities
+hey jarvis show me you do for me,capabilities
+hey jarvis what can you do quickly,capabilities
+could you tell me your functions now,capabilities
+go to youtube app now,open_youtube
+could you run youtube website please,open_youtube
+what are your skills,capabilities
+could you start google chrome,open_chrome
+show me your functions now,capabilities
+what are your abilities,capabilities
+jarvis open youtube website quickly,open_youtube
+can you exit assistant please,exit
+what are your abilities,capabilities
+assistant what can you do quickly,capabilities
+hey jarvis tell me your features for me,capabilities
+please start chrome please,open_chrome
+could you go to facebook now,open_facebook
+jarvis turn on music please,play_music
+jarvis stop system for me,exit
+can you turn on songs now,play_music
+please go to insta,open_instagram
+jarvis what is time now now,time
+could you open notepad,open_notepad
+can you what can you do quickly,capabilities
+can you what can you do now,capabilities
+tell me your capabilities,capabilities
+please tell me what to call you,assistant_name
+can you search on google,open_google
+could you show me your features please,capabilities
+hey jarvis stop system,exit
+could you tell me latest news please,news
+could you what can your features,capabilities
+goodbye system quickly,exit
+could you launch youtube quickly,open_youtube
+open my browser,open_chrome
+launch notepad now,open_notepad
+what can you do now,capabilities
+could you tell me your functions now,capabilities
+hey jarvis what is your name quickly,assistant_name
+jarvis say your name,assistant_name
+what can you do quickly,capabilities
+jarvis tell me your features,capabilities
+can you tell me today news,news
+please tell me weather today for me,weather
+assistant what can you do,capabilities
+restart system now,restart_pc
+can you what can your features,capabilities
+can you what is weather forecast,weather
+please start songs for me,play_music
+jarvis open browser now,open_chrome
+hey what can you do,capabilities
+jarvis what can your features,capabilities
+jarvis show me you do now,capabilities
+jarvis start facebook app now,open_facebook
+launch youtube app quickly,open_youtube
+jarvis what can your features,capabilities
+what can you do now,capabilities
+can you show me headlines please,news
+please shutdown system please,shutdown_pc
+can you start audio quickly,play_music
+could you turn on audio,play_music
+please give me today news please,news
+please what can you do,capabilities
+jarvis show me you do now,capabilities
+jarvis open notes app now,open_notepad
+jarvis tell me the time,time
+could you turn on songs please,play_music
+jarvis what can your functions please,capabilities
+hey jarvis start music quickly,play_music
+can you what can your features,capabilities
+jarvis what can you do,capabilities
+hey jarvis tell me your features for me,capabilities
+open facebook please,open_facebook
+open youtube app,open_youtube
+could you say what should i call you,assistant_name
+jarvis turn off computer for me,shutdown_pc
+hey jarvis show me you do please,capabilities
+could you what can your functions for me,capabilities
+jarvis open instagram for me,open_instagram
+go to google,open_google
+jarvis search youtube for machine learning for me,youtube_search
+could you show me you do quickly,capabilities
+shutdown system quickly,shutdown_pc
+can you shutdown computer,shutdown_pc
+please tell me you do please,capabilities
+jarvis what can you do,capabilities
+jarvis stop assistant now,exit
+jarvis tell me your functions quickly,capabilities
+please shutdown pc for me,shutdown_pc
+hey jarvis show me you do please,capabilities
+jarvis go to facebook app quickly,open_facebook
+what are your abilities,capabilities
+jarvis tell me your features please,capabilities
+jarvis turn off system quickly,shutdown_pc
+could you start insta now,open_instagram
+can you run notes app please,open_notepad
+please what is today weather,weather
+jarvis stop assistant,exit
+jarvis what can your features,capabilities
+could you restart pc for me,restart_pc
+can you exit assistant for me,exit
+good morning for me,greeting
+please exit system please,exit
+jarvis start audio now,play_music
+what can your functions for me,capabilities
+can you what can you do now,capabilities
+tell me how to address you,assistant_name
+jarvis tell me you do now,capabilities
+give me the time,time
+could you show me your functions quickly,capabilities
+could you look for on youtube music videos quickly,youtube_search
+turn off pc for me,shutdown_pc
+can you what is time now quickly,time
+turn on playlist please,play_music
+could you tell me weather today now,weather
+tell me what you can do,capabilities
+jarvis what can your functions please,capabilities
+please give me latest news now,news
+hey jarvis say what should i call you now,assistant_name
+jarvis tell me your features please,capabilities
+can you start youtube app please,open_youtube
+could you search youtube for music videos now,youtube_search
+show me your functions,capabilities
+what can you do,capabilities
+could you find on youtube machine learning,youtube_search
+hey jarvis shutdown pc for me,shutdown_pc
+could you open google chrome for me,open_chrome
+jarvis turn on audio quickly,play_music
+please what can you do,capabilities
+please go to youtube website,open_youtube
+please show me you do now,capabilities
+hey jarvis go to browser please,open_chrome
+hey jarvis what is weather today now,weather
+could you what is weather today quickly,weather
+what you can do,capabilities
+could you tell me your features now,capabilities
+please who made this assistant for me,creator
+please what can you do now,capabilities
+can you what can you do,capabilities
+jarvis look for on youtube machine learning,youtube_search
+please what can you do now,capabilities
+please launch Chrome,open_chrome
+hey jarvis go to youtube app please,open_youtube
+please open facebook for me,open_facebook
+what can you help me with,capabilities
+could you run youtube app quickly,open_youtube
+could you show me your functions,capabilities
+jarvis what is today weather,weather
+what are you able to do,capabilities
+what can your functions please,capabilities
+hey jarvis who made this assistant,creator
+could you who created this assistant,creator
+please open google chrome please,open_google
+jarvis give me headlines now,news
+jarvis tell me your features,capabilities
+please go to youtube website please,open_youtube
+hi now,greeting
+please say your name please,assistant_name
+please close system for me,exit
+hey jarvis tell me your features for me,capabilities
+jarvis show today weather quickly,weather
+could you give me today news now,news
+hey jarvis tell me today weather please,weather
+can you what can you do quickly,capabilities
+could you go to facebook app for me,open_facebook
+what features do you have,capabilities
+jarvis what is weather today,weather
+tell me what you can do,capabilities
+could you good morning quickly,greeting
+could you what can your functions for me,capabilities
+can you what can you do quickly,capabilities
+jarvis tell me you do now,capabilities
+jarvis what is time now,time
+could you give me the time quickly,time
+can you tell me your functions now,capabilities
+jarvis goodbye jarvis quickly,exit
+tell me your capabilities,capabilities
+hey jarvis resume music for me,play_music
+what can you do quickly,capabilities
+can you hi for me,greeting
+can you power off pc for me,shutdown_pc
+can you shutdown system now,shutdown_pc
+jarvis turn on songs now,play_music
+hey jarvis search on browser now,open_google
+jarvis start songs now,play_music
+open google chrome please,open_chrome
+can you tell me your functions now,capabilities
+could you find on youtube machine learning now,youtube_search
+hey jarvis who made this assistant for me,creator
+can you close jarvis for me,exit
+can you tell me time now quickly,time
+please reboot computer quickly,restart_pc
+can you tell me your functions,capabilities
+hey jarvis what can you do quickly,capabilities
+please what can you do,capabilities
+start notes app,open_notepad
+find on youtube machine learning,youtube_search
+can you show me your functions for me,capabilities
+please open instagram quickly,open_instagram
+please hi quickly,greeting
+hey jarvis show me your functions now,capabilities
+what is football,wiki
+tell me about football,wiki
+who is messi,wiki
+who invented python,wiki
+what is artificial intelligence,wiki
+tell me about machine learning,wiki
+who is albert einstein,wiki
+what is quantum computing,wiki
+tell me about the solar system,wiki
+who discovered gravity,wiki
+what is climate change,wiki
+tell me about world war 2,wiki
+who is stephen hawking,wiki
+what is cryptocurrency,wiki
+tell me about the internet,wiki
+who invented the telephone,wiki
+what is a black hole,wiki
+tell me about space exploration,wiki
+who was marie curie,wiki
+what is photosynthesis,wiki
+tell me about ancient egypt,wiki
+who is elon musk,wiki
+what is dna,wiki
+tell me about the human brain,wiki
+who discovered penicillin,wiki
+what is evolution,wiki
+tell me about the stock market,wiki
+who invented television,wiki
+what is a vaccine,wiki
+tell me about world peace,wiki
+who was galileo,wiki
+what is nanotechnology,wiki
+tell me about renewable energy,wiki
+who invented the internet,wiki
+what is blockchain,wiki
+tell me about space travel,wiki
+who was isaac newton,wiki
+what is genetic engineering,wiki
+tell me about climate science,wiki
+who is nikola tesla,wiki
+what is artificial life,wiki
+tell me about computer science,wiki
+search google for python programming,google
+search google for machine learning,google
+search google for web development,google
+search for artificial intelligence,google
+search google for cloud computing,google
+search for data science,google
+search google for cybersecurity,google
+search for deep learning,google
+search google for quantum mechanics,google
+search for blockchain technology,google
+search google for virtual reality,google
+search for augmented reality,google
+search google for cryptocurrency,google
+search for bitcoin,google
+search google for ethereum,google
+search for smart contracts,google
+search google for iot devices,google
+search for edge computing,google
+search google for 5g technology,google
+search for artificial intelligence jobs,google
+search google for startup ideas,google
+search for best programming languages,google
+what is today temperature,weather
+tell me the weather forecast,weather
+how is the weather outside,weather
+what is the temperature in london,weather
+weather in new york,weather
+temperature in tokyo,weather
+is it going to rain today,weather
+will it be sunny tomorrow,weather
+weather conditions now,weather
+temperature in paris,weather
+weather in sydney,weather
+is it cold today,weather
+what is the humidity,weather
+wind speed today,weather
+weather forecast for tomorrow,weather
+temperature in los angeles,weather
+weather in dubai,weather
+is it hot today,weather
+weather conditions in mumbai,weather
+temperature in singapore,weather
+latest weather update,weather
+weather in toronto,weather
+temperature forecast,weather
+what is the air quality,weather
+weather in berlin,weather
+tell me today news,news
+show me the headlines,news
+what is in the news today,news
+latest news headlines,news
+top news stories,news
+news update today,news
+current news,news
+breaking news,news
+news about technology,news
+news about politics,news
+news about sports,news
+entertainment news,news
+world news,news
+national news,news
+business news,news
+financial news,news
+science news,news
+health news,news
+news about climate,news
+news about economy,news
+news about ai,news
+news about startups,news
+tech news today,news
+latest technology news,news
+can you calculate 2 plus 2,calculator
+what is 5 times 3,calculator
+calculate 100 divided by 4,calculator
+what is the square root of 16,calculator
+calculate 7 minus 2,calculator
+what is 3 power 2,calculator
+calculate percentage 50 of 100,calculator
+what is 15 plus 25,calculator
+calculate 99 divided by 3,calculator
+what is 8 times 9,calculator
+calculate the sum of 10 and 20,calculator
+what is 50 minus 12,calculator
+calculate 6 power 3,calculator
+what is the square root of 64,calculator
+calculate 200 divided by 8,calculator
+what is 12 times 12,calculator
+calculate 1000 minus 500,calculator
+what is the average of 10 and 20,calculator
+calculate 15 power 2,calculator
+what is the square root of 100,calculator
+send me an email,email
+send an email to john,email
+compose an email,email
+write an email,email
+email notification,email
+send a message,email
+hello there,greeting
+how are you doing,greeting
+nice to meet you,greeting
+how's everything,greeting
+what's up,greeting
+good afternoon,greeting
+how's your day,greeting
+hey there,greeting
+see you later,greeting
+take care,greeting
+catch you soon,greeting
+talk to you later,greeting
+until next time,greeting
+have a good day,greeting
+enjoy,greeting
+thanks a lot,thanks
+thank you very much,thanks
+appreciate it,thanks
+much obliged,thanks
+thanks for helping,thanks
+you are awesome,thanks
+thanks for the information,thanks
+i really appreciate that,thanks
+thanks a million,thanks
+thank you kindly,thanks
+jarvis bye system quickly,exit
+jarvis give me time now,time
+can you show me headlines,news
+please show me current time,time
+what features do you have,capabilities
+reboot system now,restart_pc
+hey what can you do,capabilities
+look for on youtube python tutorials for me,youtube_search
+could you exit jarvis now,exit
+could you show me you do quickly,capabilities
+can you show me you do quickly,capabilities
+jarvis show me you do for me,capabilities
+hey jarvis goodbye assistant for me,exit
+hey what can you do,capabilities
+please what is current time,time
+tell me what you can do,capabilities
+can you who created you now,creator
+open instagram app for me,open_instagram
+could you start chrome,open_chrome
+can you tell me your functions,capabilities
+what can your features please,capabilities
+jarvis what can you do quickly,capabilities
+jarvis show weather forecast now,weather
+hey jarvis tell me your features for me,capabilities
+could you show me your functions,capabilities
+assistant what can you do,capabilities
+can you tell me your functions,capabilities
+what can your functions for me,capabilities
+jarvis tell me you do for me,capabilities
+find on youtube machine learning for me,youtube_search
+what can you do now,capabilities
+jarvis launch calc quickly,open_calculator
+show me your functions now,capabilities
+could you tell me you do quickly,capabilities
+hey jarvis start google chrome now,open_chrome
+please good evening quickly,greeting
+could you say what should i call you now,assistant_name
+can you search on browser quickly,open_google
+hey jarvis go to youtube website,open_youtube
+please tell me you do please,capabilities
+tell me your capabilities,capabilities
+jarvis launch calculator for me,open_calculator
+jarvis find on youtube music videos for me,youtube_search
+what can you do now,capabilities
+hey jarvis power off system,shutdown_pc
+hey jarvis start youtube app quickly,open_youtube
+jarvis run browser please,open_chrome
+what is what should i call you please,assistant_name
+start browser please,open_chrome
+hey jarvis tell me the time please,time
+could you what can your functions for me,capabilities
+what are your abilities,capabilities
+jarvis tell me you do now,capabilities
+jarvis what can you do please,capabilities
+could you show me your features please,capabilities
+can you stop assistant please,exit
+tell me your functions now,capabilities
+jarvis tell me you do for me,capabilities
+say your name,assistant_name
+can you go to instagram for me,open_instagram
+could you tell me current time,time
+can you turn off computer now,shutdown_pc
+hey jarvis show me your functions now,capabilities
+can you give me latest news please,news
+jarvis what can your functions please,capabilities
+hey jarvis shutdown computer please,shutdown_pc
+jarvis run notepad quickly,open_notepad
+resume playlist,play_music
+can you start playlist please,play_music
+could you show me you do quickly,capabilities
+start browser,open_chrome
+hey jarvis launch instagram for me,open_instagram
+could you show me your features please,capabilities
+what are you able to do,capabilities
+jarvis what can you do now,capabilities
+start youtube please,open_youtube
+many thanks please,thanks
+please search on browser for me,open_google
+please tell me you do please,capabilities
+could you hello please,greeting
+please launch browser,open_chrome
+could you launch instagram for me,open_instagram
+hey jarvis show me your functions now,capabilities
+say what should i call you for me,assistant_name
+what can your features please,capabilities
+show me your functions,capabilities
+please go to instagram app quickly,open_instagram
+could you tell me weather forecast quickly,weather
+give me today news please,news
+jarvis launch chrome quickly,open_chrome
+hey jarvis open calculator quickly,open_calculator
+jarvis tell me your functions quickly,capabilities
+hey jarvis bye jarvis for me,exit
+hey jarvis look for on youtube machine learning please,youtube_search
+please resume songs for me,play_music
+show me your functions,capabilities
+can you resume songs for me,play_music
+assistant what can you do quickly,capabilities
+show me your functions,capabilities
+could you run youtube please,open_youtube
+hey jarvis show me you do for me,capabilities
+can you many thanks for me,thanks
+hey jarvis tell me you do please,capabilities
+start youtube now,open_youtube
+jarvis resume music please,play_music
+please show me the time quickly,time
+launch instagram,open_instagram
+hey jarvis open browser quickly,open_chrome
+what are your skills,capabilities
+could you tell me your functions now,capabilities
+please what is time now quickly,time
+tell me what you can do,capabilities
+could you show me your functions quickly,capabilities
+jarvis look for on youtube machine learning please,youtube_search
+can you show me your functions for me,capabilities
+what are your skills,capabilities
+hey jarvis restart pc now,restart_pc
+jarvis start calculator now,open_calculator
+can you what can you do now,capabilities
+jarvis show me you do for me,capabilities
+can you exit system please,exit
+can you go to instagram app for me,open_instagram
+please launch instagram for me,open_instagram
+could you search youtube for machine learning quickly,youtube_search
+could you restart pc quickly,restart_pc
+can you tell me your functions,capabilities
+jarvis stop system please,exit
+hey jarvis search on google now,open_google
+could you what can your features,capabilities
+jarvis what can your functions please,capabilities
+can you play music please,play_music
+hey jarvis tell me you do please,capabilities
+turn off computer for me,shutdown_pc
+can you open google chrome quickly,open_chrome
+please what can you do now,capabilities
+what are you able to do,capabilities
+what are your skills,capabilities
+jarvis what can you do now,capabilities
+show me your functions,capabilities
+can you thanks for me,thanks
+hey jarvis tell me your features,capabilities
+could you show me you do quickly,capabilities
+jarvis give me latest news now,news
+hey jarvis give me today news,news
+jarvis what can you do please,capabilities
+could you tell me your features now,capabilities
+please tell me what should i call you quickly,assistant_name
+could you what can your functions for me,capabilities
+tell me you do,capabilities
+bye system for me,exit
+please turn on playlist,play_music
+can you open instagram app for me,open_instagram
+can you show me your functions for me,capabilities
+please what can you do,capabilities
+can you show me you do quickly,capabilities
+please launch facebook,open_facebook
+jarvis launch youtube app quickly,open_youtube
+power off computer for me,shutdown_pc
+could you what is what should i call you for me,assistant_name
+hey jarvis tell me your features,capabilities
+please show me your features now,capabilities
+hey jarvis turn on playlist now,play_music
+could you start notepad,open_notepad
+hey jarvis show me current time for me,time
+please turn off system quickly,shutdown_pc
+hey jarvis tell me you do please,capabilities
+hey jarvis start calculator for me,open_calculator
+please open youtube app for me,open_youtube
+please start facebook now,open_facebook
+tell me your capabilities,capabilities
+could you tell me you do quickly,capabilities
+could you turn on songs now,play_music
+jarvis find on youtube machine learning,youtube_search
+give me the time quickly,time
+please start instagram app,open_instagram
+jarvis open google now,open_google
+can you turn off computer please,shutdown_pc
+hey jarvis tell me current time now,time
+please start chrome for me,open_chrome
+jarvis show me you do now,capabilities
+can you search youtube for music videos now,youtube_search
+can you hi,greeting
+find on youtube music videos now,youtube_search
+hey jarvis what can your functions,capabilities
+tell me your functions now,capabilities
+what you can do,capabilities
+hey jarvis show me your functions now,capabilities
+please appreciate it now,thanks
+please restart system,restart_pc
+could you tell me your features now,capabilities
+what can your functions for me,capabilities
+could you thanks,thanks
+hey jarvis what can you do quickly,capabilities
+can you tell me current time please,time
+what features do you have,capabilities
+can you launch google now,open_google
+hey jarvis resume audio,play_music
+could you start facebook now,open_facebook
+jarvis who created this assistant now,creator
+could you what can your functions for me,capabilities
+what can you help me with,capabilities
+can you tell me your name now,assistant_name
+hey jarvis tell me today news please,news
+could you search on google for me,open_google
+hey jarvis tell me your features,capabilities
+hey jarvis open chrome please,open_chrome
+can you what is weather forecast quickly,weather
+please who developed you for me,creator
+what can your features please,capabilities
+could you tell me weather forecast,weather
+could you tell me you do quickly,capabilities
+hey jarvis show me your functions now,capabilities
+can you show me your functions for me,capabilities
+hey jarvis show me you do please,capabilities
+please look for on youtube python tutorials for me,youtube_search
+please tell me you do please,capabilities
+can you launch browser now,open_google
+could you start youtube app now,open_youtube
+what do people call you,assistant_name
+please open insta for me,open_instagram
+can you what can you do now,capabilities
+could you show me you do quickly,capabilities
+could you give me time now please,time
+could you show me you do quickly,capabilities
+what are you able to do,capabilities
+hey jarvis start notepad,open_notepad
+can you what can your features please,capabilities
+start youtube website,open_youtube
+start instagram app for me,open_instagram
+please show me today news,news
+please open calculator quickly,open_calculator
+turn on songs now,play_music
+resume audio now,play_music
+could you open facebook,open_facebook
+assistant what can you do quickly,capabilities
+could you show me your functions quickly,capabilities
+please show today weather,weather
+jarvis goodbye assistant quickly,exit
+tell me you do,capabilities
+please show me your features now,capabilities
+hey what can you do please,capabilities
+launch calculator for me,open_calculator
+please what can you do quickly,capabilities
+can you what can your features please,capabilities
+please stop assistant for me,exit
+could you go to instagram app quickly,open_instagram
+please launch youtube website please,open_youtube
+could you find on youtube music videos please,youtube_search
+what can I call you,assistant_name
+tell me your capabilities,capabilities
+launch youtube website please,open_youtube
+jarvis turn off system for me,shutdown_pc
+please tell me your name,assistant_name
+assistant what can you do quickly,capabilities
+hey jarvis what can your functions,capabilities
+what can you do please,capabilities
+open calc for me,open_calculator
+can you open instagram app now,open_instagram
+can you search on google chrome now,open_google
+launch google quickly,open_google
+jarvis run chrome,open_chrome
+can you what can your functions please,capabilities
+jarvis go to youtube website now,open_youtube
+could you run notepad,open_notepad
+jarvis look for on youtube machine learning now,youtube_search
+hey jarvis who developed this assistant now,creator
+please tell me you do please,capabilities
+jarvis give me current time now,time
+who made this assistant please,creator
+reboot system,restart_pc
+jarvis tell me today news now,news
+jarvis look for on youtube machine learning for me,youtube_search
+jarvis goodbye system for me,exit
+jarvis find on youtube python tutorials for me,youtube_search
+can you go to facebook for me,open_facebook
+jarvis run youtube app quickly,open_youtube
+hey what can you do,capabilities
+jarvis thank you please,thanks
+jarvis tell me you do for me,capabilities
+start the Chrome app,open_chrome
+hey jarvis tell me you do please,capabilities
+what is today weather please,weather
+tell me your capabilities,capabilities
+hey jarvis launch browser,open_chrome
+jarvis what can you do quickly,capabilities
+hey jarvis show me your functions now,capabilities
+jarvis what can your features,capabilities
+jarvis launch browser,open_chrome
+what can you do please,capabilities
+could you show me your features please,capabilities
+jarvis tell me you do now,capabilities
+hey jarvis what is the time now,time
+could you go to youtube app now,open_youtube
+show me your functions now,capabilities
+hey jarvis what is current time please,time
+could you show me your features please,capabilities
+tell me what you can do,capabilities
+go to facebook,open_facebook
+open youtube app now,open_youtube
+please hi for me,greeting
+could you close assistant for me,exit
+could you stop jarvis please,exit
+please start google chrome,open_chrome
+could you show me your features please,capabilities
+jarvis show me you do for me,capabilities
+what can you do quickly,capabilities
+please what can you do,capabilities
+can you what can you do please,capabilities
+can you launch notepad for me,open_notepad
+hey jarvis show me you do please,capabilities
+what can your functions for me,capabilities
+hey jarvis close system for me,exit
+can you tell me current time,time
+hey jarvis run notes app now,open_notepad
+hey jarvis run notes app,open_notepad
+show me your functions,capabilities
+can you show me you do quickly,capabilities
+shutdown computer please,shutdown_pc
+what can your functions please,capabilities
+launch youtube app please,open_youtube
+can you what can you do now,capabilities
+what can you do,capabilities
+jarvis turn off pc,shutdown_pc
+please good morning quickly,greeting
+jarvis launch google chrome now,open_chrome
+could you what can your features,capabilities
+hey what can you do please,capabilities
+could you run chrome please,open_chrome
+jarvis what can you do now,capabilities
+can you launch facebook app for me,open_facebook
+please look for on youtube machine learning now,youtube_search
+hey what can you do quickly,capabilities
+please tell me time now now,time
+please start youtube website now,open_youtube
+could you what can your features,capabilities
+could you hi please,greeting
+can you what is what should i call you,assistant_name
+what can you do now,capabilities
+what can you do quickly,capabilities
+what can you help me with,capabilities
+could you what can your features,capabilities
+jarvis what can your features,capabilities
+hey jarvis good morning quickly,greeting
+can you tell me latest news please,news
+jarvis launch notes app for me,open_notepad
+can you what is what should i call you now,assistant_name
+jarvis start music quickly,play_music
+can you show me your functions for me,capabilities
+jarvis tell me your functions quickly,capabilities
+hey jarvis show me you do for me,capabilities
+who developed you for me,creator
+jarvis say what should i call you,assistant_name
+hey jarvis restart system please,restart_pc
+jarvis open instagram app for me,open_instagram
+please stop system quickly,exit
+could you start youtube website quickly,open_youtube
+jarvis turn off system now,shutdown_pc
+hey jarvis tell me your features,capabilities
+please what can you do,capabilities
+jarvis tell me you do for me,capabilities
+jarvis tell me your functions quickly,capabilities
+hey jarvis launch chrome please,open_chrome
+jarvis open youtube website,open_youtube
+please start youtube website for me,open_youtube
+can you goodbye assistant,exit
+run youtube for me,open_youtube
+please run youtube website please,open_youtube
+can you run google chrome now,open_chrome
+could you shutdown computer quickly,shutdown_pc
+what can your functions please,capabilities
+hey what can you do please,capabilities
+could you launch notepad for me,open_notepad
+please run calc for me,open_calculator
+hey jarvis run notepad now,open_notepad
+please what can you do quickly,capabilities
+hey what can you do,capabilities
+jarvis resume playlist quickly,play_music
+could you who made this assistant please,creator
+can you what can you do now,capabilities
+what you can do,capabilities
+jarvis what can you do now,capabilities
+can you bye assistant quickly,exit
+can you what can your features please,capabilities
+can you start chrome,open_chrome
+what is time now now,time
+could you show me today news quickly,news
+what is football,wiki
+tell me about football,wiki
+who is messi,wiki
+who invented python,wiki
+what is artificial intelligence,wiki
+tell me about machine learning,wiki
+who is albert einstein,wiki
+what is quantum computing,wiki
+tell me about the solar system,wiki
+who discovered gravity,wiki
+search google for python programming,google
+search google for machine learning,google
+search google for web development,google
+search for artificial intelligence,google
+search google for cloud computing,google
+search for data science,google
+search google for cybersecurity,google
+search google for deep learning,google
+search google for blockchain technology,google
+search google for augmented reality,google
+what is today temperature,weather
+tell me the weather forecast,weather
+how is the weather outside,weather
+what is the temperature in london,weather
+weather in new york,weather
+temperature in tokyo,weather
+is it going to rain today,weather
+will it be sunny tomorrow,weather
+weather conditions now,weather
+temperature in paris,weather
+weather in sydney,weather
+tell me today news,news
+show me the headlines,news
+what is in the news today,news
+latest news headlines,news
+top news stories,news
+news update today,news
+current news,news
+breaking news,news
+news about technology,news
+news about sports,news
+can you calculate 2 plus 2,calculator
+what is 5 times 3,calculator
+calculate 100 divided by 4,calculator
+what is the square root of 16,calculator
+calculate 7 minus 2,calculator
+what is 3 power 2,calculator
+calculate percentage 50 of 100,calculator
+what is 15 plus 25,calculator
+calculate 99 divided by 3,calculator
+what is 8 times 9,calculator
+send me an email,email
+send an email to john,email
+compose an email,email
+write an email,email
+email notification,email
+send a message,email
+send an email to sarah,email
+compose an email to my boss,email
+write a quick email,email
+send a note,email
+what are your skills,capabilities
+hey jarvis tell me you do please,capabilities
+can you what can your functions please,capabilities
+hey jarvis show me you do please,capabilities
+hey jarvis say your name now,assistant_name
+tell me you do,capabilities
+jarvis tell me your features,capabilities
+hey jarvis run youtube for me,open_youtube
+what are you able to do,capabilities
+could you start facebook app quickly,open_facebook
+jarvis launch notepad quickly,open_notepad
+could you launch google,open_google
+tell me what you can do,capabilities
+launch the Chrome browser,open_chrome
+what are your skills,capabilities
+can you start insta now,open_instagram
+could you launch instagram app now,open_instagram
+hey jarvis power off computer now,shutdown_pc
+what can you do,capabilities
+hey jarvis tell me your features,capabilities
+jarvis give me latest news please,news
+jarvis show me time now now,time
+jarvis tell me your functions for me,capabilities
+jarvis open notepad for me,open_notepad
+could you give me the time please,time
+could you shutdown computer please,shutdown_pc
+run Google Chrome,open_chrome
+what can you do please,capabilities
+hey jarvis search youtube for python tutorials,youtube_search
+please resume songs,play_music
+can you tell me your functions,capabilities
+can you who made you please,creator
+please what can you do now,capabilities
+hey jarvis tell me today weather for me,weather
+what you do,capabilities
+can you what can you do,capabilities
+please show me your features now,capabilities
+what should I call you?,assistant_name
+what can you do for me,capabilities
+jarvis give me time now for me,time
+hey jarvis launch youtube website quickly,open_youtube
+please run notepad for me,open_notepad
+could you open google now,open_google
+please show me you do now,capabilities
+hey jarvis run google chrome quickly,open_chrome
+tell me your functions now,capabilities
+jarvis stop system now,exit
+can you what can your features,capabilities
+show me your functions,capabilities
+jarvis resume audio quickly,play_music
+jarvis show me you do now,capabilities
+please show me you do now,capabilities
+could you show me your functions quickly,capabilities
+jarvis tell me today news for me,news
+can you who created this assistant quickly,creator
+jarvis run youtube website quickly,open_youtube
+jarvis tell me your features,capabilities
+could you start notes app,open_notepad
+hey jarvis turn on songs quickly,play_music
+could you show me your functions,capabilities
+could you who made this assistant for me,creator
+tell me you do,capabilities
+show me your functions now,capabilities
+jarvis goodbye jarvis now,exit
+jarvis open instagram app now,open_instagram
+what can you do,capabilities
+can you give me today news now,news
+tell me you do,capabilities
+please show me latest news for me,news
+what features do you have,capabilities
+hey what can you do please,capabilities
+jarvis run youtube website please,open_youtube
+jarvis what is what should i call you,assistant_name
+can you good evening for me,greeting
+what can you do please,capabilities
+jarvis what can you do,capabilities
+could you start youtube quickly,open_youtube
+appreciate it now,thanks
+jarvis tell me your functions quickly,capabilities
+can you what can you do please,capabilities
+tell me current time for me,time
+jarvis run youtube for me,open_youtube
+what you do,capabilities
+hey jarvis open google now,open_google
+please tell me you do please,capabilities
+what you do,capabilities
+please start music,play_music
+can you what can you do please,capabilities
+jarvis what can you do now,capabilities
+can you show me today news for me,news
+hey jarvis open calculator please,open_calculator
+can you what is weather forecast now,weather
+jarvis show me you do now,capabilities
+jarvis what can you do,capabilities
+jarvis open google for me,open_google
+hey jarvis who created you please,creator
+hey jarvis show me today news please,news
+hey jarvis many thanks now,thanks
+please thanks for me,thanks
+jarvis tell me your features,capabilities
+what can your functions please,capabilities
+could you give me time now now,time
+hey jarvis open facebook quickly,open_facebook
+jarvis show me latest news please,news
+what you can do,capabilities
+jarvis give me latest news for me,news
+hey what can you do quickly,capabilities
+jarvis what can you do quickly,capabilities
+open google now,open_google
+show me your functions,capabilities
+please tell me today news quickly,news
+hey jarvis run calculator quickly,open_calculator
+can you what can your functions please,capabilities
+hey jarvis what can your functions,capabilities
+could you hi now,greeting
+can you tell me your functions,capabilities
+could you open youtube for me,open_youtube
+assistant what can you do quickly,capabilities
+please go to youtube for me,open_youtube
+what can you help me with,capabilities
+open Chrome browser,open_chrome
+could you tell me your functions now,capabilities
+please give me headlines quickly,news
+what can your functions for me,capabilities
+hey jarvis what can you do quickly,capabilities
+please search on google chrome,open_google
+show me your functions now,capabilities
+can you tell me your functions,capabilities
+could you tell me the time for me,time
+could you play audio for me,play_music
+what are you able to do,capabilities
+could you start notepad for me,open_notepad
+hey what can you do,capabilities
+can you show me your functions for me,capabilities
+hey what can you do,capabilities
+please what is your name for me,assistant_name
+could you launch youtube for me,open_youtube
+could you go to facebook app quickly,open_facebook
+jarvis show me current time for me,time
+could you start chrome now,open_chrome
+launch google chrome please,open_chrome
+jarvis close system please,exit
+could you turn off system,shutdown_pc
+what are your abilities,capabilities
+hey jarvis what can you do quickly,capabilities
+what can you do now,capabilities
+hello please,greeting
+please run youtube quickly,open_youtube
+please what can you do,capabilities
+tell me what should i call you quickly,assistant_name
+please what can you do,capabilities
+jarvis what can your features,capabilities
+what can you do for me,capabilities
+what can you help me with,capabilities
+resume audio for me,play_music
+could you power off pc please,shutdown_pc
+please go to facebook please,open_facebook
+jarvis what can you do quickly,capabilities
+jarvis tell me you do for me,capabilities
+can you launch google chrome quickly,open_google
+please tell me your name please,assistant_name
+jarvis power off computer now,shutdown_pc
+please launch google chrome please,open_chrome
+can you what can you do please,capabilities
+please start browser please,open_chrome
+jarvis tell me today weather now,weather
+could you show me your functions quickly,capabilities
+hey jarvis tell me your features for me,capabilities
+can you tell me time now please,time
+could you tell me weather forecast now,weather
+could you stop assistant quickly,exit
+what can your functions for me,capabilities
+can you what can your features please,capabilities
+launch insta,open_instagram
+please tell me you do please,capabilities
+what you do,capabilities
+could you launch google chrome quickly,open_chrome
+what can you do please,capabilities
+what are your abilities,capabilities
+please go to browser for me,open_google
+jarvis start google chrome now,open_chrome
+could you run browser please,open_chrome
+assistant what can you do,capabilities
+could you show me your functions,capabilities
+turn on songs for me,play_music
+go to google please,open_google
+hey jarvis start instagram app,open_instagram
+could you hi quickly,greeting
+tell me weather forecast,weather
+jarvis goodbye system please,exit
+jarvis start notepad for me,open_notepad
+can you what can you do please,capabilities
+could you run chrome quickly,open_chrome
+jarvis what can you do,capabilities
+can you give me latest news for me,news
+jarvis run calculator for me,open_calculator
+jarvis give me headlines,news
+hey jarvis show me you do for me,capabilities
+jarvis launch browser for me,open_chrome
+hey jarvis what can your functions,capabilities
+can you go to browser please,open_google
+hey jarvis open calculator now,open_calculator
+jarvis tell me your functions quickly,capabilities
+hey jarvis open google chrome quickly,open_chrome
+hey jarvis search on google chrome please,open_google
+jarvis show me you do for me,capabilities
+can you tell me your functions now,capabilities
+show me your functions,capabilities
+please tell me weather forecast now,weather
+hey jarvis run notepad please,open_notepad
+please tell me you do please,capabilities
+could you what can your features,capabilities
+could you start playlist quickly,play_music
+assistant what can you do,capabilities
+could you launch instagram quickly,open_instagram
+could you reboot system,restart_pc
+hey jarvis hello,greeting
+hey jarvis open google chrome please,open_chrome
+please what can you do quickly,capabilities
+exit jarvis now,exit
+who created this assistant now,creator
+please who made this assistant now,creator
+could you tell me you do quickly,capabilities
+could you run calculator for me,open_calculator
+show me your functions,capabilities
+can you open calculator,open_calculator
+what can you do quickly,capabilities
+please what can you do quickly,capabilities
+hey jarvis go to google chrome,open_google
+hey jarvis show me your functions now,capabilities
+show me your functions now,capabilities
+what can you help me with,capabilities
+please launch instagram now,open_instagram
+can you start chrome quickly,open_chrome
+can you start music for me,play_music
+can you what can you do please,capabilities
+could you start browser,open_chrome
+hey jarvis tell me your features,capabilities
+jarvis tell me your functions for me,capabilities
+could you show me your functions,capabilities
+jarvis power off computer,shutdown_pc
+jarvis shutdown pc quickly,shutdown_pc
+jarvis open browser,open_google
+what you do,capabilities
+look for on youtube music videos for me,youtube_search
+jarvis tell me your features please,capabilities
+assistant what can you do quickly,capabilities
+hey jarvis start calculator quickly,open_calculator
+what can you help me with,capabilities
+could you launch chrome quickly,open_chrome
+what are your skills,capabilities
+tell me you do,capabilities
+go to facebook app,open_facebook
+jarvis what can your features,capabilities
+hey jarvis turn on music now,play_music
+what can you do please,capabilities
+can you start calc for me,open_calculator
+can you what can you do please,capabilities
+tell me you do,capabilities
+what can your functions for me,capabilities
+jarvis open instagram please,open_instagram
+can you what can you do,capabilities
+hey jarvis search on google for me,open_google
+could you look for on youtube music videos,youtube_search
+thank you please,thanks
+please play playlist please,play_music
+could you tell me you do quickly,capabilities
+what are you able to do,capabilities
+jarvis tell me your features,capabilities
+hey jarvis show me you do please,capabilities
+jarvis tell me your features,capabilities
+hey what can you do please,capabilities
+jarvis what can you do please,capabilities
+can you what can your functions please,capabilities
+jarvis what can you do,capabilities
+jarvis what can your functions please,capabilities
+start google chrome,open_chrome
+show me today news please,news
+could you what can your features,capabilities
+hey jarvis start google,open_google
+please what can you do quickly,capabilities
+could you what can your functions for me,capabilities
+jarvis search youtube for machine learning now,youtube_search
+jarvis start chrome for me,open_chrome
+could you tell me your functions now,capabilities
+hey jarvis what can you do quickly,capabilities
+tell me your functions now,capabilities
+show me your functions,capabilities
+hey jarvis start audio quickly,play_music
+please shutdown system for me,shutdown_pc
+open chrome for me,open_chrome
+hey jarvis open browser please,open_chrome
+could you show me your functions quickly,capabilities
+jarvis tell me you do now,capabilities
+what are your skills,capabilities
+jarvis what can you do now,capabilities
+hey jarvis tell me your features for me,capabilities
+jarvis show me current time please,time
+hey jarvis tell me today news quickly,news
+jarvis open google please,open_google
+can you turn on playlist for me,play_music
+could you open facebook now,open_facebook
+what can your features please,capabilities
+launch youtube now,open_youtube
+jarvis tell me your functions quickly,capabilities
+can you open instagram app,open_instagram
+please shutdown computer now,shutdown_pc
+please who created you,creator
+can you what can you do now,capabilities
+what features do you have,capabilities
+jarvis open calculator,open_calculator
+could you start music quickly,play_music
+jarvis what can you do now,capabilities
+please what can you do now,capabilities
+can you open youtube quickly,open_youtube
+please what can you do quickly,capabilities
+hey what can you do please,capabilities
+could you show me your functions,capabilities
+tell me the time now,time
+what can your functions please,capabilities
+jarvis what can your functions please,capabilities
+jarvis run youtube now,open_youtube
+could you play audio now,play_music
+can you reboot pc quickly,restart_pc
+jarvis who developed this assistant please,creator
+can you tell me your functions now,capabilities
+can you close jarvis quickly,exit
+can you launch youtube,open_youtube
+could you open notepad now,open_notepad
+jarvis shutdown system,shutdown_pc
+can you what is the time,time
+hey jarvis what can you do quickly,capabilities
+can you show me your functions for me,capabilities
+hey jarvis what can you do quickly,capabilities
+what can your functions please,capabilities
+please what can you do quickly,capabilities
+could you exit system for me,exit
+can you close system,exit
+jarvis tell me your features,capabilities
+jarvis start google chrome please,open_google
+hey jarvis power off system now,shutdown_pc
+your name please,assistant_name
+can you show me time now for me,time
+hey jarvis what can your functions,capabilities
+can you give me time now please,time
+can you bye assistant for me,exit
+what can you do,capabilities
+please launch notepad for me,open_notepad
+hey jarvis what can your functions,capabilities
+please tell me a joke,joke
+tell me a joke,joke
+say something funny,joke
+make me laugh,joke
+can you tell me a joke,joke
+I need a joke,joke
+give me a joke,joke
+tell me something funny,joke
+do you know any jokes,joke
+crack a joke,joke
+give me advice,advice
+I need advice,advice
+can you advise me,advice
+please give me advice,advice
+offer me some advice,advice
+tell me some advice,advice
+what should I do,advice
+any advice for me,advice
+tell me something wise,advice
+what advice do you have,advice
+set volume to 30,set_volume
+volume 50 percent,set_volume
+turn volume down,set_volume
+increase volume to 70,set_volume
+decrease volume to 20,set_volume
+set volume to 80%,set_volume
+set sound level to 60,set_volume
+put volume at 40,set_volume
+turn volume up,set_volume
+raise volume to 90,set_volume
+set brightness to 40,set_brightness
+brightness 70 percent,set_brightness
+increase brightness to 80,set_brightness
+decrease brightness to 20,set_brightness
+lower the brightness,set_brightness
+raise brightness to 90,set_brightness
+dim the screen,set_brightness
+make screen brighter,set_brightness
+set display brightness to 50,set_brightness
+change brightness to 65,set_brightness
+play music on youtube,play_music_youtube
+play song on youtube,play_music_youtube
+search youtube for music,play_music_youtube
+play top hits on youtube,play_music_youtube
+play youtube playlist,play_music_youtube
+play music from youtube,play_music_youtube
+please play a song on youtube,play_music_youtube
+play my favorite song on youtube,play_music_youtube
+play on youtube,play_music_youtube
+search on youtube for jazz,play_music_youtube
+play rock music on youtube,play_music_youtube
+can you play music on youtube,play_music_youtube
+play songs on youtube,play_music_youtube
+youtube play some music,play_music_youtube
+play some videos on youtube,play_music_youtube
+find music on youtube,play_music_youtube
+play music youtube,play_music_youtube
+start youtube music,play_music_youtube
+play tunes on youtube,play_music_youtube
+please tell me a joke,joke
+tell me a joke,joke
+say something funny,joke
+make me laugh,joke
+can you tell me a joke,joke
+I need a joke,joke
+give me a joke,joke
+tell me something funny,joke
+do you know any jokes,joke
+crack a joke,joke
+tell me one more joke,joke
+can you make me laugh,joke
+say a funny thing,joke
+what's a good joke,joke
+tell us a joke,joke
+I could use a laugh,joke
+make me smile,joke
+give me a funny joke,joke
+any jokes for me,joke
+jarvis tell me something funny,joke
+give me advice,advice
+I need advice,advice
+can you advise me,advice
+please give me advice,advice
+offer me some advice,advice
+tell me some advice,advice
+what should I do,advice
+any advice for me,advice
+tell me something wise,advice
+what advice do you have,advice
+give me some guidance,advice
+can you suggest something,advice
+what do you recommend,advice
+I need your advice,advice
+please advise me,advice
+I'm not sure what to do,advice
+help me decide,advice
+what's your advice,advice
+can you help me,advice
+set volume to 30,set_volume
+volume 50 percent,set_volume
+turn volume down,set_volume
+increase volume to 70,set_volume
+decrease volume to 20,set_volume
+set volume to 80%,set_volume
+set sound level to 60,set_volume
+put volume at 40,set_volume
+turn volume up,set_volume
+raise volume to 90,set_volume
+volume to 45,set_volume
+set the volume to 35,set_volume
+can you set volume to 75,set_volume
+lower the volume,set_volume
+make the volume louder,set_volume
+make it quieter,set_volume
+adjust volume to 55,set_volume
+volume level 65,set_volume
+change volume to 85,set_volume
+quiet down,set_volume
+set brightness to 40,set_brightness
+brightness 70 percent,set_brightness
+increase brightness to 80,set_brightness
+decrease brightness to 20,set_brightness
+lower the brightness,set_brightness
+raise brightness to 90,set_brightness
+dim the screen,set_brightness
+make screen brighter,set_brightness
+set display brightness to 50,set_brightness
+change brightness to 65,set_brightness
+set screen to 75 brightness,set_brightness
+brighten the display,set_brightness
+screen brightness to 30,set_brightness
+can you make it brighter,set_brightness
+darken the screen,set_brightness
+brightness level 55,set_brightness
+adjust screen to 60 brightness,set_brightness
+very bright now,set_brightness
+make the screen dimmer,set_brightness
+set display to 45 percent brightness,set_brightness
+play basketball highlights on youtube,play_music_youtube
+play comedy videos on youtube,play_music_youtube
+youtube play podcasts,play_music_youtube
+play documentaries on youtube,play_music_youtube
+I'm struggling with something,advice
+I need guidance,advice
+give me more advice,advice
+help me with this,advice
+can you guide me,advice
+suggest something for me,advice
+

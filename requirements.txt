@@ -1,0 +1,16 @@
+pyttsx3
+selenium
+webdriver-manager
+pandas
+scikit-learn
+joblib
+requests
+playsound==1.2.2
+pywhatkit
+pyautogui
+pycaw
+comtypes
+wmi
+wikipedia
+SpeechRecognition
+PyAudio
