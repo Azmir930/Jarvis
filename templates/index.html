@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>J.A.R.V.I.S. HUD</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <!-- Load an elegant futuristic font -->
+    <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="hud-container">
+        <!-- Background Grid -->
+        <div class="hex-grid"></div>
+
+        <!-- Top Header -->
+        <header class="hud-header">
+            <div class="status-box left">
+                <span class="status-dot"></span>
+                <span class="status-text">SYSTEM ONLINE</span>
+            </div>
+            <div class="system-title">J.A.R.V.I.S.</div>
+            <div class="status-box right">
+                <button class="hud-btn highlight mic-toggle-btn" id="mic-toggle-btn" title="Toggle Always-On Voice">MIC: OFF</button>
+                <span id="system-time">00:00:00</span>
+                <span class="date-text" id="system-date">YYYY.MM.DD</span>
+            </div>
+        </header>
+
+        <!-- Main HUD Area -->
+        <main class="hud-main">
+            <!-- Left Side: System Diagnostics -->
+            <aside class="hud-panel left-panel">
+                <div class="panel-title">DIAGNOSTICS</div>
+                
+                <div class="data-module">
+                    <div class="module-header">CORE PROCESSOR</div>
+                    <div class="bar-chart">
+                        <div class="bar-fill" id="cpu-bar" style="width: 45%;"></div>
+                    </div>
+                    <div class="module-value"><span id="cpu-val">45</span>%</div>
+                </div>
+
+                <div class="data-module">
+                    <div class="module-header">MEMORY ALLOCATION</div>
+                    <div class="bar-chart">
+                        <div class="bar-fill" id="ram-bar" style="width: 60%;"></div>
+                    </div>
+                    <div class="module-value"><span id="ram-val">60</span>%</div>
+                </div>
+
+                <div class="data-module">
+                    <div class="module-header">POWER RESERVES</div>
+                    <div class="bar-chart">
+                        <div class="bar-fill battery" id="battery-bar" style="width: 95%;"></div>
+                    </div>
+                    <div class="module-value"><span id="battery-val">95</span>%</div>
+                </div>
+
+                <div class="data-module">
+                    <div class="module-header">UPLINK</div>
+                    <div class="network-wave">
+                        <div class="wave-bar"></div>
+                        <div class="wave-bar"></div>
+                        <div class="wave-bar"></div>
+                        <div class="wave-bar"></div>
+                    </div>
+                    <div class="module-value" style="font-size: 14px; text-align: right;">SECURE</div>
+                </div>
+            </aside>
+
+            <!-- Center: The Arc Reactor / Visualizer -->
+            <section class="hud-center">
+                <div class="reactor-container">
+                    <!-- Concentric Rings -->
+                    <div class="ring outer-ring"></div>
+                    <div class="ring middle-ring"></div>
+                    <div class="ring inner-ring"></div>
+                    <div class="ring core-ring">
+                        <div class="core-glow"></div>
+                    </div>
+                    
+                    <!-- Audio Visualizer (Shows when listening) -->
+                    <div class="audio-visualizer" id="visualizer">
+                        <div class="v-bar"></div>
+                        <div class="v-bar"></div>
+                        <div class="v-bar"></div>
+                        <div class="v-bar"></div>
+                        <div class="v-bar"></div>
+                    </div>
+                </div>
+                <div class="reactor-status" id="reactor-status">AWAITING INPUT</div>
+            </section>
+
+            <!-- Right Side: Communications / Chat -->
+            <aside class="hud-panel right-panel">
+                <div class="panel-title">COMMUNICATION LINK</div>
+                <button class="icon-btn clear-btn" onclick="clearConversation()" title="Clear Memory">⟳</button>
+                
+                <div class="chat-display" id="messages">
+                    <div class="message system">
+                        <span class="msg-time">SYS</span>
+                        <span class="msg-text">Connection established. J.A.R.V.I.S. initialized.</span>
+                    </div>
+                </div>
+
+                <div class="input-section">
+                    <div class="quick-actions">
+                        <button class="action-tag" onclick="sendCommand('what can you do')">CAPABILITIES</button>
+                        <button class="action-tag" onclick="sendCommand('what time is it')">TIME SYNC</button>
+                    </div>
+
+                    <div class="keyboard-tray" id="keyboard-tray" style="display: block;">
+                        <div class="input-box">
+                            <span class="prompt-arrow">>></span>
+                            <input type="text" id="user-input" placeholder="Enter command..." autocomplete="off">
+                        </div>
+                        <button class="hud-btn" id="send-btn" style="width: 100%;">TRANSMIT</button>
+                    </div>
+                </div>
+            </aside>
+        </main>
+        
+        <!-- Target Overlay -->
+        <div class="target-crosshair"></div>
+        <div class="corner-bracket top-left"></div>
+        <div class="corner-bracket top-right"></div>
+        <div class="corner-bracket bottom-left"></div>
+        <div class="corner-bracket bottom-right"></div>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

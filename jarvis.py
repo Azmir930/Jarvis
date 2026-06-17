@@ -112,15 +112,17 @@ try:
 except Exception:
     send_email = None
 
-try:
-    from chatbot import chat_response
-except Exception:
-    chat_response = None
+from chatbot import chat_response
 
 try:
     from get_jokes import get_random_joke
 except Exception:
     get_random_joke = None
+
+try:
+    from knowledge_base import get_static_answer
+except Exception:
+    get_static_answer = None
 
 try:
     from get_advice import get_random_advice
@@ -151,6 +153,63 @@ MODEL_PATHS = [
 ]
 VECTORIZER_PATH = os.path.join(BASE_DIR, 'vectorizer.pkl')
 CONFIDENCE_THRESHOLD = 0.25
+
+# Local FAQ to answer common factual questions without external calls
+LOCAL_FAQ = {
+    'capital of bangladesh': 'Dhaka is the capital and largest city of Bangladesh.',
+    'why is the sky blue': 'The sky appears blue because molecules in Earth\'s atmosphere scatter shorter blue wavelengths of sunlight more than longer red wavelengths, a process called Rayleigh scattering.',
+    'who invented the telephone': 'Alexander Graham Bell is widely credited with inventing the first practical telephone in 1876.',
+    'largest ocean': 'The Pacific Ocean is the largest ocean on Earth.',
+    'explain photosynthesis': 'Photosynthesis is the process by which plants, algae, and some bacteria convert sunlight, carbon dioxide, and water into chemical energy stored as glucose, releasing oxygen as a byproduct.',
+    'what causes earthquakes': 'Earthquakes are caused by sudden movements along faults in Earth\'s crust, usually when stress builds up from tectonic plate motion and then releases.',
+    'speed of light': 'The speed of light in a vacuum is approximately 299,792,458 meters per second.',
+    'who wrote hamlet': 'Hamlet was written by William Shakespeare.',
+    'tallest mountain': 'Mount Everest is the Earth\'s highest mountain above sea level, located in the Himalayas.',
+    'difference between weather and climate': 'Weather describes short-term atmospheric conditions in a place, while climate describes long-term patterns and averages of weather over years or decades.',
+    'why do seasons occur': 'Seasons occur because Earth is tilted on its axis as it orbits the Sun, so different hemispheres receive more direct sunlight at different times of the year.',
+    'what is dna': 'DNA, or deoxyribonucleic acid, is the molecule that carries genetic information in living organisms and is organized into genes.',
+    'purpose of the united nations': 'The United Nations was founded to promote peace, security, cooperation, and human rights around the world.',
+    'how does a computer work': 'A computer processes input data using hardware like a CPU and memory, executes programs stored in memory, and produces output through devices like screens or speakers.',
+    'what is the internet': 'The internet is a global network of connected computers and servers that exchange data using standard communication protocols.',
+    'define artificial intelligence': 'Artificial intelligence is the field of computer science focused on creating systems that can perform tasks that normally require human intelligence, such as learning, reasoning, and problem-solving.',
+    'why do we dream': 'Scientists believe dreams help process emotions, consolidate memories, and rehearse responses, though the exact purpose of dreaming is still being studied.',
+    'what is gravity': 'Gravity is the force that attracts objects with mass toward one another; on Earth, it pulls objects toward the planet\'s center.',
+    'explain the water cycle': 'The water cycle describes how water evaporates from surfaces, condenses into clouds, and returns as precipitation, continuously moving through Earth\'s atmosphere and surface.',
+    'what is a black hole': 'A black hole is an object with gravity so strong that not even light can escape from within its event horizon.',
+    'why is the moon visible': 'The Moon is visible because it reflects sunlight toward Earth while it orbits our planet.',
+    'what is renewable energy': 'Renewable energy comes from natural sources that are replenished, such as sunlight, wind, water, geothermal heat, and biomass.',
+    'explain blockchain technology': 'Blockchain is a distributed ledger technology where records are grouped into blocks, cryptographically linked, and shared across a network to ensure transparency and tamper resistance.',
+    'what is quantum computing': 'Quantum computing uses the principles of quantum mechanics, such as superposition and entanglement, to perform certain calculations more efficiently than classical computers.',
+    'what is cybersecurity': 'Cybersecurity is the practice of protecting computer systems, networks, and data from unauthorized access, attack, or damage.',
+    'what is probability': 'Probability measures the likelihood of an event occurring, usually expressed as a number between 0 and 1.',
+    'explain bayes theorem': 'Bayes\' theorem describes how to update the probability of a hypothesis based on new evidence, using prior probability and the likelihood of the evidence.',
+    'what is the fibonacci sequence': 'The Fibonacci sequence is a series of numbers where each number is the sum of the two preceding ones, starting with 0 and 1.',
+    'what is a matrix': 'A matrix is a rectangular array of numbers arranged in rows and columns, often used in linear algebra to represent transformations and systems of equations.',
+    'what is calculus': 'Calculus is the branch of mathematics that studies change, using derivatives to describe rates of change and integrals to measure accumulation.',
+    'what is pi': 'The value of π (pi) is approximately 3.141592653589793, and it is the ratio of a circle\'s circumference to its diameter.',
+    'what is an atom': 'An atom is the smallest unit of a chemical element, consisting of a nucleus of protons and neutrons surrounded by electrons.',
+    'what is a molecule': 'A molecule is a group of two or more atoms held together by chemical bonds.',
+    'what is evolution': 'Evolution is the process by which populations of organisms change over generations through variation, natural selection, and genetic inheritance.',
+    'what is natural selection': 'Natural selection is the process where organisms better adapted to their environment tend to survive and reproduce, passing beneficial traits to offspring.',
+    'what is the periodic table': 'The periodic table is a chart that organizes elements by increasing atomic number and recurring chemical properties.',
+    'what is nuclear fusion': 'Nuclear fusion is a reaction where atomic nuclei combine to form heavier nuclei, releasing energy.',
+    'what is nuclear fission': 'Nuclear fission is a reaction where a heavy atomic nucleus splits into smaller parts, releasing energy.',
+    'why do objects fall': 'Objects fall because gravity attracts them toward Earth\'s center.',
+    'what is entropy': 'Entropy is a measure of disorder or randomness in a system; in thermodynamics, it often increases over time.',
+    'what is relativity': 'Relativity refers to Einstein\'s theories that describe the relationships between space, time, and gravity, including special relativity and general relativity.',
+    'what is energy': 'Energy is the capacity to do work or produce change, and it comes in many forms such as kinetic, potential, thermal, and electrical.',
+    'what is momentum': 'Momentum is the product of an object\'s mass and velocity; it describes how difficult it is to stop the object.',
+    'why is the earth round': 'Earth is roughly spherical because gravity pulls matter toward the center, forming a shape with the least gravitational potential energy.',
+    'what causes tides': 'Tides are caused by the gravitational pull of the Moon and Sun on Earth\'s oceans.',
+    'what is climate change': 'Climate change refers to long-term shifts in temperature and weather patterns, often driven by human activities such as burning fossil fuels.',
+    'who was napoleon': 'Napoleon Bonaparte was a French military leader who rose to power during the French Revolution and became Emperor of the French in the early 19th century.',
+    'what caused world war i': 'World War I was triggered by the assassination of Archduke Franz Ferdinand of Austria and fueled by militarism, alliances, imperialism, and nationalism.',
+    'what caused world war ii': 'World War II was caused by aggressive expansion by Nazi Germany, Italy, and Japan, unresolved issues from World War I, and the failure of appeasement.',
+    'what was the cold war': 'The Cold War was a period of political tension between the United States and the Soviet Union after World War II, fought through proxy wars, arms races, and ideology rather than direct conflict.',
+    'what is morality': 'Morality is a system of principles that distinguish right from wrong and guide behavior based on values such as fairness and harm reduction.',
+    'what is free will': 'Free will is the idea that people can make choices independently of certain forms of external or deterministic control.',
+    'can ai be conscious': 'Whether AI can be conscious is a philosophical question; current systems do not have subjective awareness, though researchers debate future possibilities.',
+}
 
 
 def load_pickle(path: str) -> Optional[Any]:
@@ -306,8 +365,14 @@ def rule_based_intent(text: str) -> Optional[str]:
     if any(keyword in normalized for keyword in ['weather', "what's the weather", 'temperature', 'forecast']):
         return 'weather'
 
-    if any(keyword in normalized for keyword in ['news', 'headlines', "what's new", 'latest news']):
+    if any(keyword in normalized for keyword in ['time', 'what time', 'what is the time', 'current time', 'tell me the time', 'what time is it', 'what is time']):
+        return 'time'
+
+    if any(keyword in normalized for keyword in ['news', 'headlines', "what's new", 'latest news', 'match', 'world cup', 'fifa', 'sports']):
         return 'news'
+
+    if any(keyword in normalized for keyword in ['off the laptop', 'turn off the laptop', 'shut down', 'turn off computer', 'power off', 'turn off the computer', 'shutdown']):
+        return 'shutdown_laptop'
 
     if 'play' in normalized and 'youtube' in normalized:
         return 'play_music_youtube'
@@ -328,7 +393,22 @@ def rule_based_intent(text: str) -> Optional[str]:
         return 'open_website'
 
     # calculator / simple math
-    if 'calculate' in normalized or any(op in normalized for op in ['+', '-', '*', '/', 'plus', 'minus', 'times', 'divided', 'multiplied', 'multiply', 'product', 'divide', 'division', 'quotient', 'sum', 'addition', 'subtract', 'subtraction', 'square root', 'sqrt', 'power', 'factorial']):
+    has_operator = bool(re.search(r'(?<![\w])(?:\+|\-|\*|/|%)(?![\w])', normalized))
+    has_number = bool(re.search(r'\d', normalized))
+
+    explicit_math_patterns = [
+        r'\b\d+(?:\.\d+)?\b.*\b(?:plus|minus|times|multiplied|multiply|divided|divide|division|over|into|power|mod|modulo|sum|addition|subtraction|difference|product|quotient)\b.*\b\d+(?:\.\d+)?\b',
+        r'\b(?:plus|minus|times|multiplied|multiply|divided|divide|division|over|into|power|mod|modulo|sum|addition|subtraction|difference|product|quotient)\b.*\b\d+(?:\.\d+)?\b.*\b\d+(?:\.\d+)?\b',
+        r'\b\d+(?:\.\d+)?\b.*\b(?:square|squared|cubed|square root|sqrt|factorial)\b',
+        r'\b(?:square|squared|cubed|square root|sqrt|factorial)\b.*\b\d+(?:\.\d+)?\b'
+    ]
+    if 'calculate' in normalized:
+        return 'calculate'
+
+    if has_operator and has_number:
+        return 'calculate'
+
+    if any(re.search(pattern, normalized) for pattern in explicit_math_patterns):
         return 'calculate'
 
     if any(keyword in normalized for keyword in [
@@ -344,6 +424,17 @@ def rule_based_intent(text: str) -> Optional[str]:
         'what are you doing', 'what are you up to', 'what r u doing', 'what are you doing right now'
     ]):
         return 'chatbot'
+
+    # Detect simple counting/arithmetic questions like "how many" or "how much" with numbers.
+    # Only treat these as calculator requests when the question explicitly asks about quantity.
+    if any(phrase in normalized for phrase in ['how many', 'how much', 'how many are', 'how many left', 'how many more']):
+        return 'calculate'
+
+    if any(keyword in normalized for keyword in [
+        'who is ', 'what is ', 'tell me about ', 'wikipedia ', 'what are ', 'search for '
+    ]):
+        return 'wikipedia'
+
 
     return None
 
@@ -617,7 +708,18 @@ def open_website(query: str) -> str:
     }
 
     normalized = query.lower().strip()
+    desktop_app_aliases = {
+        'notepad', 'calculator', 'calc', 'paint', 'mspaint',
+        'cmd', 'command prompt', 'powershell', 'terminal',
+        'file explorer', 'explorer', 'task manager', 'taskmgr',
+        'settings', 'control panel', 'word', 'excel', 'powerpoint',
+        'outlook', 'teams', 'discord', 'telegram', 'slack', 'notion',
+        'spotify', 'vs code', 'visual studio code', 'vscode', 'code editor'
+    }
+
     if any(browser in normalized for browser in ['chrome', 'brave', 'firefox', 'edge', 'web browser', 'browser']):
+        return open_application(query)
+    if normalized in desktop_app_aliases or normalized.startswith('vs ') or normalized.startswith('visual studio code'):
         return open_application(query)
     if normalized in known_sites:
         url = known_sites[normalized]
@@ -645,7 +747,7 @@ def open_application(name: str) -> str:
         return 'Please tell me what to open.'
 
     normalized = name.lower().strip()
-    
+
     # Known applications mapping for common multi-word app names
     known_apps = {
         'vs code': 'code',
@@ -658,8 +760,28 @@ def open_application(name: str) -> str:
         'notion': 'notion',
         'spotify': 'spotify',
         'vscode': 'code',
+        'notepad': 'notepad',
+        'calculator': 'calc',
+        'calc': 'calc',
+        'paint': 'mspaint',
+        'mspaint': 'mspaint',
+        'command prompt': 'cmd',
+        'cmd': 'cmd',
+        'powershell': 'powershell',
+        'terminal': 'wt',
+        'file explorer': 'explorer',
+        'explorer': 'explorer',
+        'task manager': 'taskmgr',
+        'taskmgr': 'taskmgr',
+        'settings': 'ms-settings',
+        'control panel': 'control',
+        'word': 'winword',
+        'excel': 'excel',
+        'powerpoint': 'powerpnt',
+        'outlook': 'outlook',
+        'teams': 'teams',
     }
-    
+
     # Check if name matches a known app
     for app_alias, app_cmd in known_apps.items():
         if app_alias in normalized or normalized in app_alias:
@@ -670,7 +792,7 @@ def open_application(name: str) -> str:
                 return f'Opening {app_name}.'
             except Exception as exc:
                 return f'Unable to open {app_name}: {exc}'
-    
+
     # Browser-specific handling
     if 'chrome' in normalized and 'browser' in normalized:
         app_name = 'Chrome'
@@ -694,7 +816,15 @@ def open_application(name: str) -> str:
         webbrowser.open('https://web.whatsapp.com')
         return 'Opening WhatsApp.'
     else:
-        return open_website(name)
+        # Try a generic launch for unknown desktop app names first.
+        # Only fall back to website logic if the text looks like a URL/site.
+        if normalized.startswith('http://') or normalized.startswith('https://') or normalized.startswith('www.'):
+            return open_website(name)
+        try:
+            subprocess.Popen(['cmd', '/c', 'start', '', name], shell=False)
+            return f'Opening {name}.'
+        except Exception:
+            return open_website(name)
 
     try:
         subprocess.Popen(command, shell=False)
@@ -704,39 +834,66 @@ def open_application(name: str) -> str:
 
 
 def safe_speak(message: str) -> None:
-    """Speak text with TTS and also print a fallback on stderr."""
-    try:
-        speak(message)
-    except Exception:
-        print(message, file=sys.stderr)
+    """Print text to console only. Browser handles TTS via Web Speech API."""
+    print(f"[JARVIS] {message}")
 
 
 def search_wikipedia(query: str, sentences: int = 2) -> str:
     """Search Wikipedia for a short summary of a query."""
+    original_query = query
     query = extract_search_query(query)
     if not query:
         return 'Unable to search Wikipedia because no query was provided.'
-    summary = None
 
+    # Check local FAQ first
+    qnorm = normalize_text(query)
+    for key, answer in LOCAL_FAQ.items():
+        if key in qnorm or qnorm in key:
+            return answer
+
+    # Try python-wikipedia library first
     if WIKIPEDIA_AVAILABLE:
         try:
-            summary = wikipedia.summary(query, sentences=sentences, auto_suggest=True, redirect=True)
-        except Exception:
-            summary = None
+            result = wikipedia.summary(query, sentences=sentences, auto_suggest=True, redirect=True)
+            if result and len(result) > 50:
+                return result.strip()
+        except wikipedia.exceptions.DisambiguationError as e:
+            if e.options:
+                skip_keywords = ['rivalry', 'comparison', 'vs', 'versus', 'debate', 'mess', 'military', 'disambiguation']
+                best_option = next((opt for opt in e.options if not any(kw in opt.lower() for kw in skip_keywords)), e.options[0])
+                try:
+                    result = wikipedia.summary(best_option, sentences=sentences, auto_suggest=False, redirect=True)
+                    if result and len(result) > 50:
+                        return result.strip()
+                except Exception:
+                    pass
+        except Exception as e:
+            print(f"Wikipedia error for '{query}': {type(e).__name__}")
 
-    if not summary and requests is not None:
-        try:
-            encoded = urllib.parse.quote(query)
-            url = f'https://en.wikipedia.org/api/rest_v1/page/summary/{encoded}'
-            response = requests.get(url, timeout=7)
-            if response.status_code == 200:
-                data = response.json()
-                summary = data.get('extract') or data.get('description')
-        except Exception:
-            summary = None
-
-    if summary:
-        return summary
+    # Robust REST fallback with retries
+    if requests is not None:
+        encoded = urllib.parse.quote(query)
+        url = f'https://en.wikipedia.org/api/rest_v1/page/summary/{encoded}'
+        backoffs = [0.5, 1.0, 2.0]
+        for wait in backoffs:
+            try:
+                response = requests.get(url, timeout=5, headers={'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36'})
+                if response.status_code == 200:
+                    try:
+                        data = response.json()
+                    except Exception as je:
+                        print(f'Wikipedia REST JSON error: {je}')
+                        data = None
+                    if data:
+                        api_result = data.get('extract') or data.get('description')
+                        if api_result and len(api_result) > 20:
+                            return api_result.strip()
+                elif response.status_code == 404:
+                    break
+            except Exception as e:
+                print(f'Wikipedia API fallback error: {type(e).__name__}')
+            import time
+            time.sleep(wait)
 
     return 'I could not fetch a Wikipedia summary for that topic. Please try a more specific query.'
 
@@ -750,9 +907,19 @@ def predict_intent(text: str, model: Any, vectorizer: Any) -> Tuple[Optional[str
     if not text or model is None:
         return None, 0.0
 
+    # Debug: show the text being predicted
+    try:
+        print(f'Predicting intent for: "{text}"')
+    except Exception:
+        pass
+
     # Check rule-based intent first (keyword matching) - takes priority
     rule_intent = rule_based_intent(text)
     if rule_intent:
+        try:
+            print(f'Rule-based intent detected: {rule_intent}')
+        except Exception:
+            pass
         return rule_intent, 1.0
 
     use_pipeline = hasattr(model, 'named_steps') or hasattr(model, 'steps')
@@ -798,40 +965,69 @@ def predict_intent(text: str, model: Any, vectorizer: Any) -> Tuple[Optional[str
             confidence = 0.0
 
     if confidence >= CONFIDENCE_THRESHOLD and predicted_intent:
+        try:
+            print(f'Model predicted intent: {predicted_intent} (confidence={confidence:.2f})')
+        except Exception:
+            pass
         return predicted_intent, confidence
 
+    try:
+        print('No confident intent detected; falling back to chat/Wikipedia.')
+    except Exception:
+        pass
     return None, 0.0
 
-def listen_microphone(timeout: int = 5, phrase_time_limit: int = 10) -> Optional[str]:
-    """Listen for voice input from the default microphone."""
+def listen_microphone(timeout: int = 8, phrase_time_limit: int = 15) -> Optional[str]:
+    """Listen for voice input from the default microphone with improved timeout handling.
+    
+    Args:
+        timeout: Maximum seconds to wait for phrase to start (default 8)
+        phrase_time_limit: Maximum seconds for phrase duration (default 15)
+    
+    Returns:
+        Recognized text or None if recognition failed
+    """
     if sr is None:
         return None
 
     recognizer = sr.Recognizer()
+    # Tune recognizer for ambient conditions
+    recognizer.dynamic_energy_threshold = True
+    recognizer.pause_threshold = 0.8
+
     try:
         with sr.Microphone() as source:
-            recognizer.adjust_for_ambient_noise(source, duration=1)
+            # Give a bit more time to sample ambient noise for noisy environments
+            recognizer.adjust_for_ambient_noise(source, duration=1.5)
             print('Listening for voice input...')
-            audio = recognizer.listen(source, timeout=timeout, phrase_time_limit=phrase_time_limit)
+            try:
+                audio = recognizer.listen(source, timeout=timeout, phrase_time_limit=phrase_time_limit)
+            except sr.WaitTimeoutError:
+                print('Listening timed out waiting for phrase to start.')
+                return None
+    except sr.RequestError as exc:
+        print(f'Microphone error: {exc}')
+        return None
+    except sr.UnknownValueError:
+        print('Could not understand speech.')
+        return None
     except Exception as exc:
-        print(f'Unable to use microphone: {exc}')
+        print(f'Audio error: {exc}')
         return None
 
     try:
-        return recognizer.recognize_google(audio)
+        # Explicitly request English recognition; change if user needs other locale
+        return recognizer.recognize_google(audio, language='en-US')
     except sr.UnknownValueError:
-        print('Could not understand speech.')
+        print('Could not understand speech. Please speak clearly.')
+        return None
     except sr.RequestError as exc:
-        print(f'Speech recognition error: {exc}')
-    return None
+        print(f'Speech recognition service error: {exc}')
+        return None
+    except Exception as exc:
+        print(f'Recognition error: {exc}')
+        return None
 
-
-def choose_input_mode() -> str:
-    """Return voice input mode (voice-only configuration)."""
-    if sr is None:
-        print('Error: SpeechRecognition is unavailable. Voice mode requires SpeechRecognition.')
-        sys.exit(1)
-    return 'voice'
 
 def handle_intent(intent: Optional[str], text: str, confidence: float) -> str:
     """Route recognized intent to the correct handler or fallback to conversation and search."""
@@ -845,7 +1041,7 @@ def handle_intent(intent: Optional[str], text: str, confidence: float) -> str:
         rule_int = None
     if rule_int and rule_int in {
         'play_music', 'play_music_youtube', 'open_youtube', 'youtube_search', 'open_website',
-        'open_chrome', 'open_brave', 'open_firefox', 'open_edge', 'weather', 'news',
+        'open_chrome', 'open_brave', 'open_firefox', 'open_edge', 'weather', 'time', 'news',
         'calculate', 'send_email', 'chatbot', 'joke', 'advice', 'set_volume', 'set_brightness'
     }:
         intent = rule_int
@@ -873,6 +1069,7 @@ def handle_intent(intent: Optional[str], text: str, confidence: float) -> str:
         'open_firefox',
         'open_edge',
         'weather',
+        'time',
         'news',
         'calculate',
         'send_email',
@@ -881,6 +1078,8 @@ def handle_intent(intent: Optional[str], text: str, confidence: float) -> str:
         'advice',
         'set_volume',
         'set_brightness',
+        'wikipedia',
+        'shutdown_laptop',
     }
 
     if intent.startswith('open_') and intent not in actionable_intents:
@@ -890,23 +1089,53 @@ def handle_intent(intent: Optional[str], text: str, confidence: float) -> str:
         return result
 
     if intent not in actionable_intents:
-        # For unknown intents, prioritize Wikipedia search for factual questions
+        # For unknown intents, try (1) math calculation, (2) local FAQ, (3) Wikipedia, (4) chatbot
+        # 1) Math attempt
+        try:
+            # If there are obvious math tokens, try the calculator
+            if calculate is not None and re.search(r"\d|plus|minus|times|divided|calculate|how many|what is", normalized_text.lower()):
+                calc_result = calculate(normalized_text)
+                if calc_result and not calc_result.lower().startswith('calculation error'):
+                    safe_speak(calc_result)
+                    return calc_result
+        except Exception:
+            pass
+
+        # 2) static knowledge base fallback
+        if get_static_answer is not None:
+            static_answer = get_static_answer(normalized_text)
+            if static_answer:
+                safe_speak(static_answer)
+                return static_answer
+
+        # 3) local FAQ
+        qnorm = normalize_text(normalized_text)
+        for key, answer in LOCAL_FAQ.items():
+            if key in qnorm or qnorm in key:
+                safe_speak(answer)
+                return answer
+
+        # 4) Wikipedia / factual lookup
         if not intent or confidence < CONFIDENCE_THRESHOLD:
             summary = search_wikipedia(normalized_text)
-            # If Wikipedia search returns a meaningful result, use it
-            if summary and 'Unable to search Wikipedia' not in summary:
+            if summary and 'Unable to search Wikipedia' not in summary and 'could not fetch' not in summary.lower():
                 safe_speak(summary)
                 return summary
-        # Fall back to chat response if Wikipedia fails or returns no result
-        fallback_reply = generate_chat_response(normalized_text, conversation_history)
+
+        # 4) Chatbot fallback
+        if chat_response is not None:
+            fallback_reply = chat_response(normalized_text, conversation_history)
+        else:
+            fallback_reply = generate_chat_response(normalized_text, conversation_history)
+            
         if fallback_reply:
             safe_speak(fallback_reply)
             return fallback_reply
-        # If both Wikipedia and chat fail, return the Wikipedia message
-        if not intent or confidence < CONFIDENCE_THRESHOLD:
-            summary = search_wikipedia(normalized_text)
-            safe_speak(summary)
-            return summary
+
+        # Last resort
+        last_resort = 'I am not sure how to help with that. Could you rephrase your question?'
+        safe_speak(last_resort)
+        return last_resort
 
     try:
         if intent == 'play_music':
@@ -936,6 +1165,22 @@ def handle_intent(intent: Optional[str], text: str, confidence: float) -> str:
             result = get_weather(location or None)
             safe_speak(result)
             return result
+
+        if intent == 'time':
+            current_time = datetime.datetime.now().strftime('%I:%M %p')
+            current_date = datetime.datetime.now().strftime('%A, %B %d, %Y')
+            result = f'The current time is {current_time}. Today is {current_date}.'
+            safe_speak(result)
+            return result
+
+        if intent == 'shutdown_laptop':
+            result = 'Shutting down the laptop now.'
+            safe_speak(result)
+            if os.name == 'nt':
+                os.system('shutdown /s /t 5')
+            else:
+                os.system('shutdown -h +1')
+            sys.exit(0)
 
         if intent == 'news':
             if get_news is None:
@@ -1061,6 +1306,21 @@ def handle_intent(intent: Optional[str], text: str, confidence: float) -> str:
             safe_speak(response)
             return response
 
+        if intent == 'wikipedia':
+            summary = search_wikipedia(normalized_text)
+            if summary and 'Unable to search Wikipedia' not in summary and 'could not fetch' not in summary.lower() and "I couldn't find any information" not in summary:
+                safe_speak(summary)
+                return summary
+            else:
+                # Fall back to advanced LLM if Wikipedia fails
+                if chat_response is not None:
+                    reply = chat_response(normalized_text, conversation_history)
+                    safe_speak(reply)
+                    return reply
+                msg = "I couldn't find any information on that."
+                safe_speak(msg)
+                return msg
+
         message = f'I detected intent "{intent}" with confidence {confidence:.2f}, but there is no handler for it.'
         safe_speak(message)
         return message
@@ -1071,7 +1331,7 @@ def handle_intent(intent: Optional[str], text: str, confidence: float) -> str:
 
 
 def main() -> None:
-    """Run the Jarvis assistant loop."""
+    """Run the Jarvis assistant loop with voice input and optional text fallback."""
     model = find_and_load_model()
     vectorizer = find_and_load_vectorizer()
 
@@ -1083,54 +1343,108 @@ def main() -> None:
         print('Error: vectorizer.pkl could not be loaded for the model. If using a pipeline-based model, also provide intent_model.joblib.')
         sys.exit(1)
 
-    choose_input_mode()
-    safe_speak('Jarvis is ready. Voice-only mode enabled.')
-    print('Jarvis is ready in voice-only mode. Speak to interact.')
+    # Determine input mode
+    use_voice = sr is not None
+    if use_voice:
+        safe_speak('Jarvis is ready. Voice mode enabled. Say "switch to text" to use text input.')
+        print('Jarvis is ready. Voice mode enabled. (Say "switch to text" to use text input, or type text anytime by pressing Ctrl+C)')
+    else:
+        print('Jarvis is ready. Text mode (voice not available).')
     
     voice_fail_count = 0
-    MAX_VOICE_FAILS = 3
+    MAX_VOICE_FAILS = 5
+    text_mode = False
 
     while True:
-        user_input = listen_microphone() or ''
-        if not user_input:
-            voice_fail_count += 1
-            if voice_fail_count >= MAX_VOICE_FAILS:
-                print(f'Too many failed voice attempts ({voice_fail_count}). Please try again.')
-                safe_speak('Microphone issue detected. Retrying voice input.')
-                voice_fail_count = 0
+        try:
+            # Attempt voice input if enabled and not in text mode
+            if use_voice and not text_mode:
+                # Increase timeout to allow more time to start speaking and longer phrase window
+                user_input = listen_microphone(timeout=12, phrase_time_limit=20)
+                if user_input:
+                    voice_fail_count = 0
+                    print(f'You said: {user_input}')
+                else:
+                    voice_fail_count += 1
+                    if voice_fail_count >= MAX_VOICE_FAILS:
+                        print(f'\n⚠ Voice recognition failed {voice_fail_count} times.')
+                        print('Switching to text input mode. Type your commands or say "switch to voice" to retry.')
+                        print('(Type "help" for available commands)')
+                        text_mode = True
+                        voice_fail_count = 0
+                    else:
+                        print(f'No input received. Try again. ({voice_fail_count}/{MAX_VOICE_FAILS})')
+                    continue
             else:
-                print(f'No voice input received. Try again. ({voice_fail_count}/{MAX_VOICE_FAILS})')
-            continue
-        voice_fail_count = 0
-        print(f'You said: {user_input}')
+                # Text input mode
+                if not use_voice or text_mode:
+                    try:
+                        user_input = input('You: ').strip()
+                    except EOFError:
+                        continue
+                    if not user_input:
+                        continue
+                    print(f'You typed: {user_input}')
 
-        if not user_input:
-            continue
+            if not user_input:
+                continue
 
-        command = user_input.lower().strip()
-        if command in {'exit', 'quit', 'bye', 'goodbye'}:
-            safe_speak('Goodbye. Talk to you soon.')
-            break
-        if command in {'switch to text', 'use text input'}:
-            print('Voice-only mode is enabled. Cannot switch to text.')
-            continue
+            command = user_input.lower().strip()
+            
+            # Handle mode switching
+            if command in {'exit', 'quit', 'bye', 'goodbye'}:
+                safe_speak('Goodbye. Talk to you soon.')
+                break
+            if command == 'switch to voice' and use_voice:
+                text_mode = False
+                voice_fail_count = 0
+                print('Switched to voice mode.')
+                safe_speak('Switched to voice mode. Go ahead and speak.')
+                continue
+            if command == 'switch to text':
+                text_mode = True
+                print('Switched to text mode.')
+                continue
+            if command == 'help':
+                help_text = '''
+Available commands:
+  - "switch to text" / "switch to voice" : toggle input mode
+  - "exit" / "quit" / "bye" : close Jarvis
+  - "what can you do" : list capabilities
+  - Or just ask/say anything!
+                '''
+                print(help_text)
+                continue
 
-        # Multi-turn handling: if assistant previously asked for a weather location,
-        # treat the next user utterance as the location and call the weather handler directly.
-        last_assistant = None
-        if conversation_history:
-            last_assistant = conversation_history[-1]
-        if last_assistant and last_assistant[0] == 'assistant' and 'Which location would you like the weather for?' in last_assistant[1]:
-            # user_input is the location
-            location = user_input.strip()
-            result = get_weather(location) if get_weather is not None else 'Weather handler unavailable.'
-            safe_speak(result)
-        else:
-            intent, confidence = predict_intent(user_input, model, vectorizer)
-            result = handle_intent(intent, user_input, confidence)
-        print(result)
-        conversation_history.append(('user', user_input))
-        conversation_history.append(('assistant', result))
+            # Multi-turn handling: if assistant previously asked for a weather location,
+            # treat the next user utterance as the location and call the weather handler directly.
+            last_assistant = None
+            if conversation_history:
+                last_assistant = conversation_history[-1]
+            if last_assistant and last_assistant[0] == 'assistant' and 'Which location would you like the weather for?' in last_assistant[1]:
+                # user_input is the location
+                location = user_input.strip()
+                result = get_weather(location) if get_weather is not None else 'Weather handler unavailable.'
+                safe_speak(result)
+            else:
+                intent, confidence = predict_intent(user_input, model, vectorizer)
+                result = handle_intent(intent, user_input, confidence)
+            print(result)
+            conversation_history.append(('user', user_input))
+            conversation_history.append(('assistant', result))
+        
+        except KeyboardInterrupt:
+            # Allow switching to text input with Ctrl+C
+            if use_voice and not text_mode:
+                print('\n(Ctrl+C: Switching to text mode. Type your commands.)')
+                text_mode = True
+            else:
+                print('\nGoodbye!')
+                safe_speak('Goodbye.')
+                break
+        except Exception as exc:
+            print(f'Unexpected error: {exc}')
+            safe_speak('Sorry, I encountered an error. Please try again.')
 
 
 if __name__ == '__main__':

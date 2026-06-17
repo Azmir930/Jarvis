@@ -1,0 +1,609 @@
+Q: What is the capital of Bangladesh?
+A: Dhaka is the capital and largest city of Bangladesh.
+
+Q: Why is the sky blue?
+A: The sky appears blue because molecules in Earth's atmosphere scatter shorter blue wavelengths of sunlight more than longer red wavelengths, a process called Rayleigh scattering.
+
+Q: Who invented the telephone?
+A: Alexander Graham Bell is widely credited with inventing the first practical telephone in 1876.
+
+Q: What is the largest ocean on Earth?
+A: The Pacific Ocean is the largest ocean on Earth.
+
+Q: Explain photosynthesis.
+A: Photosynthesis is the process by which plants, algae, and some bacteria convert sunlight, carbon dioxide, and water into chemical energy stored as glucose, releasing oxygen as a byproduct.
+
+Q: What causes earthquakes?
+A: Earthquakes are caused by sudden movements along faults in Earth's crust, usually when stress builds up from tectonic plate motion and then releases.
+
+Q: What is the speed of light?
+A: The speed of light in a vacuum is approximately 299,792,458 meters per second.
+
+Q: Who wrote Hamlet?
+A: Hamlet was written by William Shakespeare.
+
+Q: What is the tallest mountain in the world?
+A: Mount Everest is the Earth's highest mountain above sea level, located in the Himalayas.
+
+Q: What is the difference between weather and climate?
+A: Weather describes short-term atmospheric conditions in a place, while climate describes long-term patterns and averages of weather over years or decades.
+
+Q: Why do seasons occur?
+A: Seasons occur because Earth is tilted on its axis as it orbits the Sun, so different hemispheres receive more direct sunlight at different times of the year.
+
+Q: What is DNA?
+A: DNA, or deoxyribonucleic acid, is the molecule that carries genetic information in living organisms and is organized into genes.
+
+Q: What is the purpose of the United Nations?
+A: The United Nations was founded to promote peace, security, cooperation, and human rights around the world.
+
+Q: How does a computer work?
+A: A computer processes input data using hardware like a CPU and memory, executes programs stored in memory, and produces output through devices like screens or speakers.
+
+Q: What is the internet?
+A: The internet is a global network of connected computers and servers that exchange data using standard communication protocols.
+
+Q: Define artificial intelligence.
+A: Artificial intelligence is the field of computer science focused on creating systems that can perform tasks that normally require human intelligence, such as learning, reasoning, and problem-solving.
+
+Q: Why do we dream?
+A: Scientists believe dreams help process emotions, consolidate memories, and rehearse responses, though the exact purpose of dreaming is still being studied.
+
+Q: What is gravity?
+A: Gravity is the force that attracts objects with mass toward one another; on Earth, it pulls objects toward the planet's center.
+
+Q: Explain the water cycle.
+A: The water cycle describes how water evaporates from surfaces, condenses into clouds, and returns as precipitation, continuously moving through Earth's atmosphere and surface.
+
+Q: What is a black hole?
+A: A black hole is an object with gravity so strong that not even light can escape from within its event horizon.
+
+Q: Why is the moon visible?
+A: The Moon is visible because it reflects sunlight toward Earth while it orbits our planet.
+
+Q: What is renewable energy?
+A: Renewable energy comes from natural sources that are replenished, such as sunlight, wind, water, geothermal heat, and biomass.
+
+Q: Explain blockchain technology.
+A: Blockchain is a distributed ledger technology where records are grouped into blocks, cryptographically linked, and shared across a network to ensure transparency and tamper resistance.
+
+Q: What is quantum computing?
+A: Quantum computing uses the principles of quantum mechanics, such as superposition and entanglement, to perform certain calculations more efficiently than classical computers.
+
+Q: What is cybersecurity?
+A: Cybersecurity is the practice of protecting computer systems, networks, and data from unauthorized access, attack, or damage.
+
+Q: What is 125 × 48?
+A: 125 × 48 equals 6000.
+
+Q: Solve: 3x + 5 = 20.
+A: x = 5.
+
+Q: Find the square root of 144.
+A: The square root of 144 is 12.
+
+Q: What is the derivative of x²?
+A: The derivative of x² with respect to x is 2x.
+
+Q: Integrate x³.
+A: The integral of x³ is x⁴/4 + C.
+
+Q: What is the Pythagorean theorem?
+A: The Pythagorean theorem states that in a right triangle, a² + b² = c², where c is the hypotenuse.
+
+Q: Solve: x² − 9 = 0.
+A: The solutions are x = 3 and x = -3.
+
+Q: What is a prime number?
+A: A prime number is a natural number greater than 1 that has no positive divisors other than 1 and itself.
+
+Q: Find the LCM of 12 and 18.
+A: The least common multiple of 12 and 18 is 36.
+
+Q: Find the GCD of 24 and 36.
+A: The greatest common divisor of 24 and 36 is 12.
+
+Q: What is probability?
+A: Probability measures the likelihood of an event occurring, usually expressed as a number between 0 and 1.
+
+Q: Explain Bayes' theorem.
+A: Bayes' theorem describes how to update the probability of a hypothesis based on new evidence.
+
+Q: What is the Fibonacci sequence?
+A: The Fibonacci sequence starts with 0 and 1, and each subsequent number is the sum of the previous two.
+
+Q: What is a matrix?
+A: A matrix is a rectangular array of numbers arranged in rows and columns.
+
+Q: Solve: 2x + 3y = 12 and x − y = 1.
+A: The solution is x = 3 and y = 2.
+
+Q: What is calculus?
+A: Calculus is the branch of mathematics that studies change using derivatives and accumulation using integrals.
+
+Q: Find 20% of 350.
+A: 20% of 350 is 70.
+
+Q: Convert 3/4 to a percentage.
+A: 3/4 is 75%.
+
+Q: What is the value of π?
+A: The value of π is approximately 3.141592653589793.
+
+Q: Explain logarithms.
+A: A logarithm is the power to which a base must be raised to produce a given number.
+
+Q: What is an exponential function?
+A: An exponential function has the form f(x) = a·bˣ, where the variable is in the exponent and b is a constant base.
+
+Q: Find the area of a circle with radius 7.
+A: The area is πr², so with radius 7 it is 49π, approximately 153.94.
+
+Q: What is a vector?
+A: A vector is a quantity that has both magnitude and direction.
+
+Q: Explain complex numbers.
+A: Complex numbers have a real part and an imaginary part, usually written as a + bi where i² = -1.
+
+Q: What is linear algebra?
+A: Linear algebra is the study of vectors, vector spaces, and linear transformations.
+
+Q: If all cats are animals and Tom is a cat, what is Tom?
+A: Tom is an animal.
+
+Q: A farmer has 17 sheep; all but 9 die. How many remain?
+A: Nine sheep remain.
+
+Q: Which weighs more: 1 kg of iron or 1 kg of cotton?
+A: They weigh the same: both are 1 kilogram.
+
+Q: What comes next: 2, 4, 8, 16, ?
+A: The next number is 32.
+
+Q: Explain deductive reasoning.
+A: Deductive reasoning starts with general premises and derives conclusions that must be true if the premises are true.
+
+Q: Explain inductive reasoning.
+A: Inductive reasoning draws general conclusions from specific observations, often without absolute certainty.
+
+Q: Solve the Tower of Hanoi problem.
+A: The Tower of Hanoi is solved recursively; the minimum moves for n disks is 2^n - 1.
+
+Q: Can an unstoppable force meet an immovable object?
+A: This is a paradox because an unstoppable force and an immovable object cannot both exist in the same logical framework.
+
+Q: Why is circular reasoning flawed?
+A: Circular reasoning is flawed because it uses the conclusion as a premise, providing no independent justification.
+
+Q: What is Occam's Razor?
+A: Occam's Razor advises choosing the simplest explanation that fits the facts.
+
+Q: Explain the liar paradox.
+A: The liar paradox involves a statement like "This sentence is false," which cannot consistently be true or false.
+
+Q: What is confirmation bias?
+A: Confirmation bias is the tendency to favor information that confirms existing beliefs.
+
+Q: What is critical thinking?
+A: Critical thinking is carefully evaluating information and arguments to form reasoned judgments.
+
+Q: What is a logical fallacy?
+A: A logical fallacy is an error in reasoning that weakens an argument.
+
+Q: Explain the Monty Hall problem.
+A: In the Monty Hall problem, switching doors after a goat is revealed gives a 2/3 chance of winning the car, while staying gives 1/3.
+
+Q: If yesterday was tomorrow, what day is today?
+A: This is a paradoxical statement that has no consistent answer in normal chronology.
+
+Q: Can a set contain itself?
+A: In standard set theory, allowing a set to contain itself leads to paradoxes, so it is usually not permitted.
+
+Q: What is Gödel's incompleteness theorem?
+A: Gödel's incompleteness theorem states that any consistent formal system powerful enough to encode arithmetic cannot prove all true statements about arithmetic.
+
+Q: Explain game theory.
+A: Game theory studies strategic interactions where each participant's payoff depends on the choices of all participants.
+
+Q: What is Nash equilibrium?
+A: A Nash equilibrium is a situation where no player can benefit by changing strategy while the other players keep theirs unchanged.
+
+Q: Solve a Sudoku strategy problem.
+A: A common strategy is to eliminate possibilities by scanning rows, columns, and boxes until only one number fits a cell.
+
+Q: Explain paradoxes.
+A: Paradoxes are statements or situations that contain contradictions or defy intuitive logic.
+
+Q: What is decision theory?
+A: Decision theory studies how people make choices under uncertainty and evaluates the outcomes of different actions.
+
+Q: What is abductive reasoning?
+A: Abductive reasoning infers the most likely explanation from incomplete evidence.
+
+Q: Can AI truly reason?
+A: Current AI can mimic some reasoning, but whether it can truly reason like a human is still debated.
+
+Q: What is a variable?
+A: A variable is a named place in a program where values can be stored and changed.
+
+Q: Explain OOP.
+A: Object-oriented programming organizes code around objects that combine data and behavior, using classes, inheritance, and polymorphism.
+
+Q: What is inheritance?
+A: Inheritance allows a class to derive properties and methods from another class.
+
+Q: What is polymorphism?
+A: Polymorphism lets objects of different types be treated as instances of a common interface.
+
+Q: What is recursion?
+A: Recursion is when a function calls itself to solve smaller instances of the same problem.
+
+Q: What is a linked list?
+A: A linked list is a chain of nodes where each node contains data and a reference to the next node.
+
+Q: What is a stack?
+A: A stack is a last-in, first-out data structure.
+
+Q: What is a queue?
+A: A queue is a first-in, first-out data structure.
+
+Q: What is a binary tree?
+A: A binary tree is a hierarchical data structure where each node has up to two children.
+
+Q: Explain binary search.
+A: Binary search finds an item in a sorted list by repeatedly dividing the search interval in half.
+
+Q: What is Big-O notation?
+A: Big-O notation describes how an algorithm's running time or space requirements grow as input size increases.
+
+Q: Difference between array and vector in C++.
+A: In C++, arrays have fixed size, while vectors are dynamic arrays that can grow and shrink.
+
+Q: What is a hash table?
+A: A hash table stores key-value pairs and uses a hash function to compute an index for fast lookup.
+
+Q: Explain dynamic programming.
+A: Dynamic programming solves problems by breaking them into overlapping subproblems and reusing previously computed results.
+
+Q: What is memoization?
+A: Memoization stores results of expensive function calls so they can be reused later without recomputing.
+
+Q: Write a C++ program to reverse a string.
+A: #include <algorithm>
+#include <iostream>
+#include <string>
+int main() {
+    std::string s = "hello";
+    std::reverse(s.begin(), s.end());
+    std::cout << s;
+    return 0;
+}
+
+Q: Write Python code to sort a list.
+A: numbers = [3, 1, 2]
+numbers.sort()
+print(numbers)
+
+Q: What is REST API?
+A: A REST API is a web service that uses HTTP methods to access and manipulate resources.
+
+Q: What is JSON?
+A: JSON is a text format for structured data using attribute-value pairs and arrays.
+
+Q: Explain SQL joins.
+A: SQL joins combine rows from two or more tables based on related columns.
+
+Q: What is Git?
+A: Git is a distributed version control system for tracking source code changes.
+
+Q: Difference between frontend and backend.
+A: Frontend is the user-facing part of an application, while backend is the server-side logic and data storage.
+
+Q: What is multithreading?
+A: Multithreading runs multiple sequences of executed instructions concurrently within a program.
+
+Q: Explain machine learning.
+A: Machine learning teaches computers to recognize patterns and make predictions from data.
+
+Q: What is deep learning?
+A: Deep learning is a type of machine learning that uses neural networks with many layers.
+
+Q: What is an atom?
+A: An atom is the smallest unit of a chemical element, made of protons, neutrons, and electrons.
+
+Q: What is a molecule?
+A: A molecule is a group of atoms bonded together.
+
+Q: Explain evolution.
+A: Evolution is the process by which populations change over generations through variation and natural selection.
+
+Q: What is natural selection?
+A: Natural selection is the process where organisms with advantageous traits reproduce more successfully.
+
+Q: What is the periodic table?
+A: The periodic table organizes chemical elements by increasing atomic number and similar properties.
+
+Q: What is nuclear fusion?
+A: Nuclear fusion is the combining of light atomic nuclei into a heavier nucleus, releasing energy.
+
+Q: What is nuclear fission?
+A: Nuclear fission is the splitting of a heavy nucleus into smaller parts, releasing energy.
+
+Q: Why do objects fall?
+A: Objects fall because gravity pulls them toward Earth's center.
+
+Q: What is entropy?
+A: Entropy is a measure of disorder or randomness in a system.
+
+Q: What is relativity?
+A: Relativity is Einstein's theory describing how space, time, and gravity are related.
+
+Q: Explain Newton's laws.
+A: Newton's laws describe motion: inertia; force equals mass times acceleration; and action-reaction.
+
+Q: What is energy?
+A: Energy is the capacity to do work or cause change.
+
+Q: What is momentum?
+A: Momentum is mass times velocity and measures how difficult it is to stop an object.
+
+Q: Why is the Earth round?
+A: The Earth is round because gravity pulls matter toward the center from all directions.
+
+Q: What causes tides?
+A: Tides are caused mainly by the Moon's gravity and, to a lesser extent, the Sun's gravity.
+
+Q: What is the ozone layer?
+A: The ozone layer is a part of the upper atmosphere that absorbs most of the Sun's ultraviolet radiation.
+
+Q: What is climate change?
+A: Climate change describes long-term shifts in Earth's climate, often driven by human greenhouse gas emissions.
+
+Q: What is dark matter?
+A: Dark matter is unseen matter inferred from its gravitational effects on galaxies.
+
+Q: What is dark energy?
+A: Dark energy is a mysterious force causing the universe's expansion to accelerate.
+
+Q: What is a neutron star?
+A: A neutron star is a dense remnant of a massive star that exploded as a supernova.
+
+Q: What is antimatter?
+A: Antimatter consists of particles with opposite charges to their matter counterparts.
+
+Q: What is a virus?
+A: A virus is a tiny infectious agent that replicates only inside living cells.
+
+Q: What is a vaccine?
+A: A vaccine stimulates the immune system to protect against disease.
+
+Q: Explain CRISPR.
+A: CRISPR is a gene-editing tool that can precisely modify DNA sequences.
+
+Q: What is biotechnology?
+A: Biotechnology uses living organisms or systems to create useful products.
+
+Q: Who was Napoleon?
+A: Napoleon Bonaparte was a French military leader who became Emperor of France in the early 19th century.
+
+Q: What caused World War I?
+A: World War I was caused by the assassination of Archduke Franz Ferdinand and tensions from alliances, militarism, imperialism, and nationalism.
+
+Q: What caused World War II?
+A: World War II was caused by aggressive expansion by Nazi Germany, Italy, and Japan and unresolved issues from World War I.
+
+Q: What was the Cold War?
+A: The Cold War was the period of political tension between the United States and the Soviet Union after World War II.
+
+Q: Who was Julius Caesar?
+A: Julius Caesar was a Roman general and statesman who helped end the Roman Republic.
+
+Q: What was the Roman Empire?
+A: The Roman Empire was the ancient state centered in Rome that ruled much of Europe, North Africa, and the Middle East.
+
+Q: What was the Renaissance?
+A: The Renaissance was a European cultural movement from the 14th to 17th century focused on art, science, and learning.
+
+Q: Who was Leonardo da Vinci?
+A: Leonardo da Vinci was an Italian Renaissance artist and inventor known for works such as the Mona Lisa.
+
+Q: What was the Industrial Revolution?
+A: The Industrial Revolution was the transition to machine-based manufacturing in the 18th and 19th centuries.
+
+Q: Who was Mahatma Gandhi?
+A: Mahatma Gandhi was an Indian leader who used nonviolent resistance to help India gain independence.
+
+Q: What was the French Revolution?
+A: The French Revolution was the 1789 uprising that overthrew the monarchy and established a republic in France.
+
+Q: Who discovered America?
+A: Christopher Columbus is traditionally credited with reaching the Americas in 1492, though indigenous peoples were already living there.
+
+Q: What was the Silk Road?
+A: The Silk Road was a network of trade routes connecting Asia and Europe.
+
+Q: What was the Ottoman Empire?
+A: The Ottoman Empire was a powerful empire centered in modern-day Turkey from the 14th to early 20th century.
+
+Q: Who was Alexander the Great?
+A: Alexander the Great was a Macedonian king who created one of the largest empires of the ancient world.
+
+Q: What was the Great Depression?
+A: The Great Depression was a severe global economic downturn during the 1930s.
+
+Q: What caused the fall of Rome?
+A: The fall of Rome involved internal political instability, economic troubles, military decline, and invasions by barbarian tribes.
+
+Q: What was the Space Race?
+A: The Space Race was the Cold War competition between the United States and the Soviet Union to explore space.
+
+Q: Who was Abraham Lincoln?
+A: Abraham Lincoln was the 16th U.S. president who led the nation through the Civil War and abolished slavery.
+
+Q: What was the Berlin Wall?
+A: The Berlin Wall was a barrier built in 1961 dividing East and West Berlin until it fell in 1989.
+
+Q: What was the Magna Carta?
+A: The Magna Carta was a 1215 document limiting the power of the English king and establishing basic legal rights.
+
+Q: What was the Enlightenment?
+A: The Enlightenment was an intellectual movement in the 18th century emphasizing reason, science, and individual rights.
+
+Q: What was the American Revolution?
+A: The American Revolution was the conflict where the thirteen American colonies gained independence from Britain.
+
+Q: What was the Treaty of Versailles?
+A: The Treaty of Versailles was the 1919 peace agreement that officially ended World War I and imposed terms on Germany.
+
+Q: What was the Cuban Missile Crisis?
+A: The Cuban Missile Crisis was the 1962 standoff between the United States and the Soviet Union over Soviet missiles in Cuba.
+
+Q: Write a story about a robot king.
+A: Once upon a time, a robot king ruled a city of machines but learned kindness when a child showed him how to care for others.
+
+Q: Create a fantasy world.
+A: Imagine a world of floating islands, glowing forests, and friendly sky whales traveling between cities of crystal.
+
+Q: Invent a new sport.
+A: A new sport could be hoverball, where teams use jet boots to score by passing a glowing orb through moving goals.
+
+Q: Design a futuristic city.
+A: A futuristic city could have vertical gardens, autonomous vehicles, solar glass towers, and public spaces built around water and green spaces.
+
+Q: Write a poem about AI.
+A: A poem about AI might celebrate machines learning from light, weaving patterns of thought through day and night.
+
+Q: Create a superhero.
+A: A superhero could be Lumina, who draws energy from the sun and uses it to heal people and protect the planet.
+
+Q: Invent a new language.
+A: A new language could use simple symbols, melodic sounds, and clear rules so people from many cultures can learn it easily.
+
+Q: Describe life on Mars.
+A: Life on Mars would feel cold and dusty, with red rocks everywhere and habitats designed to protect people from the thin atmosphere.
+
+Q: Write a sci-fi movie plot.
+A: In a sci-fi movie, explorers discover an ancient machine on a distant planet that changes reality and forces them to choose between home and discovery.
+
+Q: Create a time-travel paradox.
+A: A time-travel paradox arises when someone goes back in time and prevents their own journey, creating a contradiction in events.
+
+Q: Design an alien species.
+A: An alien species could be intelligent gas-filled beings that communicate with colors and float above their world.
+
+Q: Write a mystery story.
+A: A mystery story follows a detective unraveling clues after a priceless artifact disappears during a stormy night.
+
+Q: Create a magical artifact.
+A: A magical artifact could be a ring that lets its wearer understand any language and mend broken things with light.
+
+Q: Invent a board game.
+A: A board game could mix strategy with storytelling, where players build kingdoms and complete quests using cards and dice.
+
+Q: Write a horror story.
+A: A horror story might follow a family trapped in an old house where shadows move and whispers come from the walls.
+
+Q: Create a mythological creature.
+A: A mythological creature could be a winged lion with a serpent tail that guards hidden treasures in the forest.
+
+Q: Design a space station.
+A: A space station could spin to create gravity, include gardens and laboratories, and host people from many nations.
+
+Q: Write a dialogue between AI and a human.
+A: Human: "Can you help me understand this?" AI: "I can explain what I know and learn from your questions."
+
+Q: Create a new holiday.
+A: A new holiday could celebrate kindness and community with shared meals, music, and acts of service.
+
+Q: Invent a new technology.
+A: A new technology could be wearable translators that instantly convert speech into any language.
+
+Q: Write a fairy tale.
+A: A fairy tale could tell of a humble child who finds a magical key that opens doors to wonder and friendship.
+
+Q: Create a dystopian society.
+A: A dystopian society could be one where people rely on strict technology rules to monitor behavior and limit freedom.
+
+Q: Create a utopian society.
+A: A utopian society could be one where people live in harmony, share resources fairly, and care for the planet.
+
+Q: Write a comedy sketch.
+A: A comedy sketch could follow a confused robot trying to take over a bakery but keeps mixing up cakes and computers.
+
+Q: Invent a new musical instrument.
+A: A new instrument could combine strings and light, playing notes when players wave glowing fingers in the air.
+
+Q: What is morality?
+A: Morality is a system of principles that helps people decide right from wrong.
+
+Q: What is free will?
+A: Free will is the idea that people can make choices independently, not simply follow predetermined rules.
+
+Q: Is lying ever justified?
+A: Many people say lying can sometimes be justified to prevent harm, but it depends on the situation and values involved.
+
+Q: What makes an action good?
+A: An action is often considered good when it helps others, respects rights, and causes less harm.
+
+Q: Can AI be conscious?
+A: Most experts agree current AI does not have consciousness, though the question of future conscious machines is still debated.
+
+Q: What is utilitarianism?
+A: Utilitarianism is an ethical theory that says the best action is the one that creates the greatest good for the greatest number.
+
+Q: What is existentialism?
+A: Existentialism is a philosophy that emphasizes individual freedom, choice, and responsibility in creating meaning.
+
+Q: What is determinism?
+A: Determinism is the idea that every event is caused by previous events and natural laws, leaving no room for random choice.
+
+Q: What is justice?
+A: Justice is the principle of fairness and equal treatment under the law.
+
+Q: What are human rights?
+A: Human rights are basic rights and freedoms that belong to every person simply because they are human.
+
+Q: Should AI have rights?
+A: Whether AI should have rights depends on whether it is conscious and capable of experiences, a complex ethical question.
+
+Q: Is privacy a human right?
+A: Many people and legal systems recognize privacy as a fundamental human right.
+
+Q: What is the meaning of life?
+A: Different cultures and philosophies offer various answers, but many say meaning comes from relationships, purpose, and values.
+
+Q: What is consciousness?
+A: Consciousness is the awareness of oneself and the ability to have experiences.
+
+Q: Can machines think?
+A: Machines can perform tasks that resemble thinking, but whether they truly think like humans is debated.
+
+Q: What is the trolley problem?
+A: The trolley problem is an ethics thought experiment about whether to sacrifice one person to save several others.
+
+Q: Should autonomous weapons exist?
+A: Many ethicists are concerned about autonomous weapons because they remove human judgment from life-or-death decisions.
+
+Q: Is immortality desirable?
+A: Immortality raises questions about meaning, resources, and whether endless life would be desirable.
+
+Q: What is personal identity?
+A: Personal identity is what makes a person the same individual over time, including memories and character.
+
+Q: Can morality be objective?
+A: Some philosophers argue morality can be objective, while others say it depends on culture and personal values.
+
+Q: Is knowledge certain?
+A: Most philosophers say very little knowledge is absolutely certain, though some facts can be highly reliable.
+
+Q: What is truth?
+A: Truth is a statement or idea that accurately matches reality or facts.
+
+Q: What is wisdom?
+A: Wisdom is using knowledge and experience to make good choices and understand deeper meanings.
+
+Q: What responsibilities do AI developers have?
+A: AI developers should build systems that are safe, fair, transparent, and respect privacy and human rights.
+
+Q: How should humanity prepare for advanced AI?
+A: Humanity should prepare by creating ethical rules, investing in education, and ensuring AI benefits everyone.

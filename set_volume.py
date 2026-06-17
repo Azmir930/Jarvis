@@ -1,4 +1,11 @@
-from pycaw.pycaw import AudioUtilities
+try:
+    from pycaw.pycaw_helper import AudioUtilities
+except ImportError:
+    try:
+        from pycaw.pycaw import AudioUtilities
+    except ImportError:
+        AudioUtilities = None
+
 try:
     from text_to_speech import speak
 except Exception:
@@ -7,6 +14,8 @@ except Exception:
 
 
 def _get_endpoint_volume():
+    if AudioUtilities is None:
+        raise RuntimeError("pycaw library not properly installed. Please run: pip install pycaw comtypes")
     device = AudioUtilities.GetSpeakers()
     return device.EndpointVolume
 

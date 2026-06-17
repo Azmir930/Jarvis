@@ -1,85 +1,178 @@
 from typing import List, Tuple, Optional
+import threading
+
+try:
+    from transformers import AutoModelForCausalLM, AutoTokenizer
+    import torch
+    TRANSFORMERS_AVAILABLE = True
+except ImportError:
+    TRANSFORMERS_AVAILABLE = False
+
+# Global model state
+tokenizer = None
+model = None
+_load_lock = threading.Lock()
+_model_loaded = False
+_model_failed = False
+_fail_reason = ""
+
+# Owner information
+OWNER_NAME = "User"  # Change this to your actual name
+OWNER_INFO = {
+    "name": OWNER_NAME,
+    "title": "My Owner",
+}
+
+# Knowledge base for common questions
+KNOWLEDGE_BASE = {
+    "earn money": "There are many ways to earn money: freelancing, selling items online, tutoring, starting a business, investing, or taking on a side job. What interests you?",
+    "best job": "The best job depends on your skills and interests. Some popular options are software development, healthcare, business, and creative fields.",
+    "how to make money": "You can make money through: employment, freelancing, selling items, providing services, or passive income through investments.",
+    "investment": "Investments can include stocks, bonds, real estate, or starting a business. Consider your risk tolerance and financial goals.",
+    "career advice": "Choose a career that matches your skills and interests. Consider education, experience, and job market demand.",
+}
 
 
-def _last_user_message(history: Optional[List[Tuple[str, str]]]) -> Optional[str]:
-    if not history:
-        return None
-    for role, text in reversed(history):
-        if role == 'user' and text:
-            return text
-    return None
+def _load_model():
+    """Load the local Qwen instruct model. Thread-safe, only loads once."""
+    global tokenizer, model, _model_loaded, _model_failed, _fail_reason
+    
+    if _model_loaded:
+        return True
+    if _model_failed:
+        return False
+        
+    with _load_lock:
+        if _model_loaded:
+            return True
+        if _model_failed:
+            return False
+            
+        if not TRANSFORMERS_AVAILABLE:
+            _model_failed = True
+            _fail_reason = "transformers or torch not installed."
+            return False
+            
+        try:
+            print("[JARVIS] Downloading/Loading local AI model (Qwen2.5-0.5B-Instruct). This may take a minute...")
+            model_name = "Qwen/Qwen2.5-0.5B-Instruct"
+            device = "cuda" if torch.cuda.is_available() else "cpu"
+            
+            tokenizer = AutoTokenizer.from_pretrained(model_name)
+            model = AutoModelForCausalLM.from_pretrained(
+                model_name,
+                torch_dtype=torch.float16 if torch.cuda.is_available() else torch.float32,
+                low_cpu_mem_usage=True
+            ).to(device)
+            
+            _model_loaded = True
+            print("[JARVIS] Local AI model loaded successfully!")
+            return True
+        except Exception as e:
+            _model_failed = True
+            _fail_reason = str(e)
+            print(f"[JARVIS] Failed to load local model: {e}")
+            return False
 
 
-def _last_assistant_message(history: Optional[List[Tuple[str, str]]]) -> Optional[str]:
-    if not history:
-        return None
-    for role, text in reversed(history):
-        if role == 'assistant' and text:
-            return text
-    return None
+
+def preload_model():
+    """Call this at server startup to load the model in a background thread."""
+    t = threading.Thread(target=_load_model, daemon=True)
+    t.start()
+
+
+def _check_knowledge_base(text: str) -> Optional[str]:
+    """Check for questions in knowledge base and return predefined answers."""
+    t_lower = text.lower()
+    
+    # Owner name questions
+    if any(phrase in t_lower for phrase in ["owner name", "your owner", "owner's name", "my name", "what is your owner"]):
+        if "owner name" in t_lower or "owner" in t_lower:
+            return f"My owner's name is {OWNER_INFO['name']}."
+    
+    # Who are you questions
+    if any(phrase in t_lower for phrase in ["who are you", "what are you", "who is this", "what is this"]):
+        return f"I'm Jarvis, an AI assistant. I work for {OWNER_INFO['name']}."
+    
+    # Help/capabilities
+    if any(phrase in t_lower for phrase in ["what can you do", "help me", "tell me what you can do", "capabilities"]):
+        return "I can help you with music, news, weather, jokes, email, brightness, volume, calculations, and conversation. What would you like?"
+    
+    # Check knowledge base for matching topics
+    for keyword, answer in KNOWLEDGE_BASE.items():
+        if keyword in t_lower:
+            return answer
+    
+    return None  # No match, use BlenderBot
 
 
 def chat_response(text: str, history: Optional[List[Tuple[str, str]]] = None) -> str:
-    """Context-aware chatbot fallback that uses recent conversation history.
-
-    - `history` is a list of (role, text) tuples, where role is 'user' or 'assistant'.
-    - The function intentionally avoids importing or calling back into `jarvis` to prevent circular imports.
-    """
+    """Advanced conversational AI using a local instruct model (Qwen)."""
     if not text or not text.strip():
         return "I'm here. What would you like to talk about?"
 
     t = text.strip()
-    lower = t.lower()
+    
+    # Check knowledge base first for common questions
+    kb_answer = _check_knowledge_base(t)
+    if kb_answer:
+        return kb_answer
 
-    # Very direct greetings and presence checks
-    if any(greet in lower for greet in ['hi', 'hello', 'hey', 'good morning', 'good afternoon', 'good evening']):
-        return 'Hello there! I am Jarvis. What would you like to chat about today?'
-    if 'are you there' in lower or 'you there' in lower:
-        return 'Yes — I am here. I am listening whenever you want to talk.'
+    # Check if the model is ready
+    if not _model_loaded:
+        if _load_lock.locked():
+            return "My advanced conversational brain is currently downloading and loading in the background. Please give me a minute to finish!"
+        elif not _load_model():
+            return "I am a simple AI assistant. I can answer questions from my knowledge base, play music, or check the weather, but I couldn't load my advanced conversational brain right now."
 
-    # If user asks about capabilities or identity
-    if 'who are you' in lower or 'what are you' in lower or "your name" in lower:
-        return 'I am Jarvis, your local assistant. I can chat with you, open websites, play music, fetch news and weather, send email, and help with small tasks.'
-    if 'what can you' in lower or 'what do you do' in lower or 'your skills' in lower or 'your abilities' in lower:
-        return 'I can chat naturally, answer questions, open sites, play music, get weather and news, and help with everyday tasks. Tell me what you would like to do.'
-    if 'how are you' in lower or 'how is it going' in lower or 'how have you been' in lower:
-        return 'I am doing well, thanks for asking. I am here to chat or help with what you need.'
-    if any(keyword in lower for keyword in ['tell me something', 'say something', 'give me an idea', 'give me an opinion', 'share something interesting']):
-        return 'Sure — what would you like? A fun fact, a thoughtful idea, or a quick suggestion?'
-    if any(keyword in lower for keyword in ['what do you think', 'what is your opinion', 'how do you feel']):
-        return 'That is a thoughtful question. I can share a perspective or help explore the idea with you.'
-    if any(keyword in lower for keyword in ['i feel', "i'm feeling", 'i am feeling', 'today was', 'my day', 'i had a']):
-        return 'I am here to listen. Would you like to tell me more about that?'
-    if 'can you' in lower and 'math' in lower:
-        return 'Yes — I can help with calculations. Say "calculate 2+2" or ask me to compute an expression.'
-    if 'thank' in lower or 'thanks' in lower:
-        return 'You are welcome. I am happy to keep chatting if you want.'
-    if any(keyword in lower for keyword in ['bye', 'goodbye', 'see you', 'talk later', 'see ya']):
-        return 'Goodbye! It was nice talking with you.'
+    try:
+        device = "cuda" if torch.cuda.is_available() else "cpu"
+        
+        # Build messages for the chat template
+        messages = [
+            {"role": "system", "content": "You are Jarvis, a helpful, intelligent, and concise AI assistant. You provide accurate answers to math, science, programming, reasoning, and general knowledge questions."}
+        ]
+        
+        recent = history[-6:] if history else []  # last 6 turns
+        for role, msg in recent:
+            if msg and msg.strip():
+                mapped_role = "user" if role == "user" else "assistant"
+                messages.append({"role": mapped_role, "content": msg.strip()})
+                
+        messages.append({"role": "user", "content": t})
 
-    # Use history to provide continuity
-    last_user = _last_user_message(history)
-    last_assistant = _last_assistant_message(history)
+        # Format using the model's specific chat template
+        prompt_text = tokenizer.apply_chat_template(
+            messages,
+            tokenize=False,
+            add_generation_prompt=True
+        )
 
-    # If the message is a short follow-up, try to continue the previous topic
-    if len(t.split()) <= 4 and last_user:
-        snippet = last_user.strip()
-        if len(snippet) > 60:
-            snippet = snippet[:57] + '...'
-        return f'Continuing about "{snippet}" — tell me more or ask a specific question.'
+        model_inputs = tokenizer([prompt_text], return_tensors="pt").to(device)
 
-    # If the assistant recently asked for clarification, treat this as an answer
-    if last_assistant and last_assistant.strip().endswith('?'):
-        return f'Thanks for the details. I will try to help with: "{t}".'
+        # Generate response
+        generated_ids = model.generate(
+            model_inputs.input_ids,
+            max_new_tokens=512,
+            temperature=0.6,
+            top_p=0.9,
+            do_sample=True,
+            pad_token_id=tokenizer.eos_token_id,
+        )
 
-    # Handle explicit question marks with a helpful prompt
-    if t.endswith('?'):
-        return 'That sounds like a thoughtful question. Can you give me a bit more detail so I can answer better?'
+        # Extract only the newly generated tokens
+        response_ids = [
+            output_ids[len(input_ids):] for input_ids, output_ids in zip(model_inputs.input_ids, generated_ids)
+        ]
 
-    # Default behavior: echo with an invitation to continue, using history to feel connected
-    if last_user:
-        if last_user.lower() != lower:
-            return f'I heard: "{t}". Earlier you mentioned "{last_user}" — would you like to continue that topic or talk about something new?'
-        return f'I heard: "{t}". I am here to keep the conversation going if you want.'
+        response = tokenizer.batch_decode(response_ids, skip_special_tokens=True)[0]
 
-    return f'I heard: "{t}". Tell me more or ask me to do something specific.'
+        if not response or not response.strip():
+            return "I'm not sure what to say to that. Could you tell me more?"
+
+        return response.strip()
+
+    except Exception as e:
+        print(f"Local LLM Error: {e}")
+        return "I encountered an error while thinking. Could you try rephrasing that?"

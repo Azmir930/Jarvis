@@ -14,10 +14,12 @@ except Exception:
 
 _sapi_voice = None
 _pyttsx3_engine = None
-_engine_lock = threading.Lock()
-_sapi_lock = threading.Lock()
+_engine_lock = threading.RLock()  # Changed to RLock for reentrant locking
+_sapi_lock = threading.RLock()    # Changed to RLock for reentrant locking
+_global_speak_lock = threading.RLock()  # Master lock for all speech (RLock for reentrant support)
 _sapi_thread = None
 _fallback_process = None
+_current_speaking = False
 
 
 def _initialize_sapi_voice():
@@ -30,6 +32,17 @@ def _initialize_sapi_voice():
         voice = comtypes_client.CreateObject('SAPI.SpVoice')
         voice.Volume = 100
         voice.Rate = 0
+        
+        # Try to set male voice (usually index 1 or higher)
+        try:
+            voices = voice.GetVoices()
+            if voices.Count > 1:
+                # Try to find male voice (index 1 is typically male)
+                voice.Voice = voices.Item(1)
+        except Exception:
+            # If voice selection fails, use default
+            pass
+        
         _sapi_voice = voice
         return _sapi_voice
     except Exception:
@@ -122,6 +135,7 @@ def _speak_sapi(text: str) -> bool:
     voice = _initialize_sapi_voice()
     if voice is None:
         return False
+    
     with _sapi_lock:
         _stop_current_speech()
 
@@ -137,12 +151,14 @@ def _speak_sapi(text: str) -> bool:
         thread = threading.Thread(target=_run_speech, daemon=True)
         _sapi_thread = thread
         thread.start()
+        thread.join(timeout=30)  # Wait for speech to finish
     return True
 
 def _speak_pyttsx3(text: str) -> bool:
     engine = _initialize_pyttsx3()
     if engine is None:
         return False
+    
     with _engine_lock:
         _stop_current_speech()
 
@@ -155,13 +171,17 @@ def _speak_pyttsx3(text: str) -> bool:
 
         thread = threading.Thread(target=_run_speech, daemon=True)
         thread.start()
+        thread.join(timeout=30)  # Wait for speech to finish
     return True
 
 
 def speak(text: str) -> None:
-    """Speak text with the best available TTS engine."""
-    if _speak_sapi(text):
-        return
-    if _speak_pyttsx3(text):
-        return
-    _speak_windows_fallback(text)
+    """Speak text with SAPI voice engine only (male voice).
+    
+    This ensures only one consistent voice speaks the text.
+    """
+    with _global_speak_lock:
+        if _speak_sapi(text):
+            return
+        # If SAPI fails, silently continue (no fallback to avoid multiple voices)
+        print(f"[TTS] Could not speak: {text}")

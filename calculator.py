@@ -24,13 +24,18 @@ def normalize_math_expression(expression: str) -> str:
     expression = re.sub(r"\b(what is|what's|calculate|compute|evaluate|please|find|give me|how much is|solve|is)\b", '', expression)
     expression = expression.replace('^', '**')
     expression = re.sub(r'(?<=\d)\s*[xX]\s*(?=\d)', '*', expression)
+
+    # Normalize explicit number-based math phrases before generic replacements.
+    expression = re.sub(r'\b([0-9\.]+)\s*(?:divided\s+by|divide|division|over)\s*([0-9\.]+)', r'\1 / \2', expression)
+    expression = re.sub(r'\b([0-9\.]+)\s+into\s+([0-9\.]+)', r'\2 / \1', expression)
+    expression = re.sub(r'\b([0-9\.]+)\s*(?:square|squared)\b', r'\1 ** 2', expression)
+    expression = re.sub(r'\b([0-9\.]+)\s*(?:cube|cubed)\b', r'\1 ** 3', expression)
+
     phrase_replacements = [
-        (r'\bdivided by\b', '/'),
         (r'\bmultiplied by\b', '*'),
         (r'\btimes\b', '*'),
         (r'\bplus\b', '+'),
         (r'\bminus\b', '-'),
-        (r'\bover\b', '/'),
         (r'\bmodulo\b', '%'),
         (r'\bmod\b', '%'),
         (r'\bto the power of\b', '**'),
